@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://namansingh-csjmu.github.io/ZoraEventsKanpur/sitemap.xml
