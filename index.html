@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Zora Events — Kanpur's 3D Luxury Decoration Atelier</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090C">
+<meta name="description" content="Bespoke balloon arches, floral backdrops, and candlelit celebration styling in Kanpur. 100% real photographed setups, complimentary delivery, open 24x7.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2309090C' stroke='%23D4AF5A' stroke-width='2.5'/%3E%3Cpath d='M19 22h26L22 42h23' fill='none' stroke='%23F7F4EC' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ====== 3-COLOR LUXURY SYSTEM: OBSIDIAN BLACK · CHAMPAGNE GOLD · WARM IVORY ====== */
+:root{
+  --black:#09090C;
+  --black-2:#101014;
+  --black-3:#17171D;
+  --ivory:#F7F4EC;
+  --ivory-2:#EFEADF;
+  --white:#FFFFFF;
+  --gold:#D4AF5A;
+  --gold-lt:#F1DC9E;
+  --gold-dk:#9E7B2F;
+  --gold-grad:linear-gradient(125deg,#A68232 0%,#F2DE9F 48%,#C9A24B 100%);
+  --gold-soft:rgba(212,175,90,.12);
+  --gold-line:rgba(212,175,90,.28);
+  --on-dk:#F7F4EC;
+  --on-dk-2:rgba(247,244,236,.72);
+  --on-dk-3:rgba(247,244,236,.48);
+  --on-lt:#111114;
+  --on-lt-2:rgba(17,17,20,.68);
+  --on-lt-3:rgba(17,17,20,.48);
+  --line-dk:rgba(255,255,255,.09);
+  --line-lt:rgba(17,17,20,.11);
+  --fd:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --fs:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --spring:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:116px;background:var(--black)}
+body{font-family:var(--fs);background:var(--black);color:var(--on-dk);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;position:relative}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--gold);color:var(--black)}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:var(--black)}
+::-webkit-scrollbar-thumb{background:rgba(212,175,90,.35);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:var(--gold)}
+
+.ic{width:16px;height:16px;fill:currentColor;flex-shrink:0;display:block}
+.ic-s{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;display:block}
+.wrap{max-width:1320px;margin:0 auto;padding:0 36px;width:100%}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* Scroll Progress */
+.scroll-progress{position:fixed;top:0;left:0;height:2px;background:var(--gold-grad);z-index:10002;width:0;transition:width .08s linear;box-shadow:0 0 12px rgba(212,175,90,.5)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--fs);font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;padding:15px 30px;border-radius:999px;transition:transform .3s var(--spring),box-shadow .3s var(--ease),background .25s,color .25s;white-space:nowrap}
+.btn-gold{background:var(--gold-grad);color:var(--black);box-shadow:0 12px 34px rgba(212,175,90,.28)}
+.btn-gold:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 18px 44px rgba(212,175,90,.42)}
+.btn-glass{background:rgba(255,255,255,.06);color:var(--ivory);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(212,175,90,.35)}
+.btn-glass:hover{background:rgba(212,175,90,.16);transform:translateY(-2px);box-shadow:inset 0 0 0 1px var(--gold)}
+.btn-link{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-lt);padding:10px 0;position:relative;transition:gap .28s var(--ease)}
+.btn-link::after{content:'';position:absolute;left:0;right:0;bottom:6px;height:1px;background:var(--gold-line);transition:background .25s}
+.btn-link:hover{gap:15px}
+.btn-link:hover::after{background:var(--gold)}
+.btn-link-lt{color:var(--on-lt)}
+.btn-link-lt::after{background:rgba(17,17,20,.28)}
+.btn-link-lt:hover::after{background:var(--gold-dk)}
+.btn .ic,.btn .ic-s{width:14px;height:14px}
+
+/* Eyebrow & Headings */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.64rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:'';width:26px;height:1px;background:var(--gold)}
+.eyebrow-lt{color:var(--gold-dk)}
+.eyebrow-lt::before{background:var(--gold-dk)}
+.sec-title{font-family:var(--fd);font-size:clamp(2.5rem,4.9vw,4rem);font-weight:400;line-height:1.04;letter-spacing:-.02em;color:var(--ivory)}
+.sec-title em{font-style:italic;font-weight:400;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sec-title-lt{color:var(--on-lt)}
+.sec-title-lt em{background:linear-gradient(125deg,#7A5B19 0%,#C49A3E 52%,#8E6D24 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+/* Announcement Bar */
+.announce{position:fixed;top:0;left:0;right:0;height:36px;z-index:950;background:var(--black);border-bottom:1px solid rgba(212,175,90,.22);color:var(--on-dk-2);display:flex;align-items:center;justify-content:center;gap:12px;padding:0 44px 0 18px;font-size:.64rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.announce b{color:var(--gold-lt);font-weight:700}
+.announce a{color:var(--gold-lt);border-bottom:1px solid var(--gold-line);padding-bottom:1px}
+.announce .close{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:24px;height:24px;display:flex;align-items:center;justify-content:center;color:var(--on-dk-2)}
+.announce .close:hover{color:var(--gold-lt)}
+
+/* Navigation */
+.nav{position:fixed;top:36px;left:0;right:0;height:78px;z-index:900;background:rgba(9,9,12,.58);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-bottom:1px solid transparent;transition:top .25s var(--ease),background .3s,border-color .3s}
+body.hide-announce .nav{top:0}
+.nav.sc{background:rgba(9,9,12,.92);border-bottom-color:rgba(212,175,90,.2)}
+.nav-in{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-logo{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.nav-logo img{height:40px;width:auto;object-fit:contain;border-radius:50%;border:1.5px solid rgba(212,175,90,.65);box-shadow:0 0 22px rgba(212,175,90,.22);flex-shrink:0}
+.nav-brand{display:flex;flex-direction:column;line-height:1}
+.nav-name{font-family:var(--fd);font-size:1.38rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ivory)}
+.nav-city{font-size:.54rem;font-weight:700;letter-spacing:.36em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{position:relative;font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dk-2);padding:6px 0;transition:color .25s}
+.nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:center;transition:transform .3s var(--ease)}
+.nav-links a:hover{color:var(--gold-lt)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-wa{display:inline-flex;align-items:center;gap:8px;background:var(--gold-grad);color:var(--black);font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:11px 20px;border-radius:999px;white-space:nowrap;flex-shrink:0;box-shadow:0 8px 24px rgba(212,175,90,.25);transition:transform .28s var(--spring),box-shadow .28s}
+.nav-wa:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(212,175,90,.4)}
+.nav-wa .ic{width:13px;height:13px}
+
+/* ====== INTERACTIVE 3D HERO STAGE ====== */
+.hero{position:relative;padding:154px 0 0;background:radial-gradient(ellipse 68% 58% at 72% 40%,rgba(212,175,90,.16),rgba(212,175,90,.03) 44%,transparent 72%),radial-gradient(ellipse 46% 42% at 15% 18%,rgba(247,244,236,.07),transparent 70%),linear-gradient(180deg,#0C0C10 0%,#09090C 100%);overflow:hidden}
+body.hide-announce .hero{padding-top:118px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:60px;align-items:center;padding-bottom:84px}
+.hero-copy{min-width:0;position:relative;z-index:4}
+.hero-meta{display:inline-flex;align-items:center;gap:12px;font-size:.64rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:26px}
+.hero-meta i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px rgba(212,175,90,.9)}
+.hero h1{font-family:var(--fd);font-size:clamp(3.2rem,6.5vw,5.9rem);font-weight:400;line-height:.96;letter-spacing:-.025em;color:var(--ivory);margin-bottom:26px}
+.hero h1 em{display:block;font-style:italic;font-weight:400;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-sub{font-size:.98rem;line-height:1.82;color:var(--on-dk-2);max-width:490px;margin-bottom:38px}
+.hero-sub strong{color:var(--ivory);font-weight:600}
+.hero-ctas{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-bottom:54px}
+.hero-stats{display:flex;gap:38px;flex-wrap:wrap;padding-top:26px;border-top:1px solid var(--line-dk)}
+.hst b{display:block;font-family:var(--fd);font-size:2.2rem;font-weight:500;line-height:1;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hst span{font-size:.58rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--on-dk-3)}
+
+/* True CSS 3D Stage */
+.hero-3d{position:relative;perspective:1500px;min-width:0;display:flex;align-items:center;justify-content:center;padding:24px 0}
+.stage-3d{position:relative;width:100%;max-width:520px;aspect-ratio:1/1.02;transform-style:preserve-3d;transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-8deg));transition:transform .16s ease-out}
+
+/* 3D Orbital Champagne Gold Rings */
+.orbit{position:absolute;top:50%;left:50%;border-radius:50%;border:1px solid rgba(212,175,90,.34);pointer-events:none;transform-style:preserve-3d}
+.orbit-a{width:108%;height:108%;margin:-54% 0 0 -54%;transform:translateZ(-40px) rotateX(68deg) rotateZ(0deg);animation:orbitA 22s linear infinite;border-color:rgba(212,175,90,.35)}
+.orbit-b{width:88%;height:88%;margin:-44% 0 0 -44%;transform:translateZ(-15px) rotateY(72deg) rotateX(24deg);animation:orbitB 28s linear infinite reverse;border-color:rgba(247,244,236,.18)}
+@keyframes orbitA{from{transform:translateZ(-40px) rotateX(68deg) rotateZ(0deg)}to{transform:translateZ(-40px) rotateX(68deg) rotateZ(360deg)}}
+@keyframes orbitB{from{transform:translateZ(-15px) rotateY(72deg) rotateX(24deg) rotateZ(0deg)}to{transform:translateZ(-15px) rotateY(72deg) rotateX(24deg) rotateZ(360deg)}}
+
+/* Glossy 3D Floating Balloon Spheres */
+.orb{position:absolute;border-radius:50%;pointer-events:none;animation:orbFloat 6s ease-in-out infinite;box-shadow:0 24px 48px rgba(0,0,0,.55)}
+.orb-gold-lg{width:86px;height:86px;top:4%;right:6%;background:radial-gradient(circle at 30% 26%,#FFF6D4 0%,#E5C56E 24%,#B08A32 62%,#4B3811 100%);transform:translateZ(78px);animation-delay:-1s}
+.orb-ivory{width:54px;height:54px;bottom:14%;left:-2%;background:radial-gradient(circle at 32% 28%,#FFFFFF 0%,#F2EEE4 38%,#BDB6A6 78%,#5D5952 100%);transform:translateZ(95px);animation-delay:-3s}
+.orb-obsidian{width:64px;height:64px;bottom:2%;right:14%;background:radial-gradient(circle at 30% 25%,#5A5A64 0%,#1E1E24 40%,#070709 82%);box-shadow:0 24px 48px rgba(0,0,0,.7),inset -2px -2px 10px rgba(212,175,90,.28);transform:translateZ(68px);animation-delay:-2s}
+.orb-gold-sm{width:34px;height:34px;top:18%;left:8%;background:radial-gradient(circle at 32% 26%,#FFF8DE 0%,#DFC06B 34%,#9A772A 82%);transform:translateZ(110px);animation-delay:-4s}
+@keyframes orbFloat{0%,100%{margin-top:0}50%{margin-top:-14px}}
+
+/* 3D Backplate Frame + Dual Floating Photos */
+.deck-frame{position:absolute;left:4%;top:6%;width:66%;aspect-ratio:3/4;border-radius:16px;border:1px solid rgba(212,175,90,.42);background:linear-gradient(145deg,rgba(212,175,90,.09),transparent);transform:translateZ(-28px)}
+.hv-card{position:absolute;cursor:pointer;border-radius:14px;overflow:hidden;box-shadow:0 36px 80px rgba(0,0,0,.78);transition:box-shadow .35s,border-color .35s;background:var(--black-2);border:1px solid rgba(255,255,255,.12)}
+.hv-card:hover{border-color:rgba(212,175,90,.75);box-shadow:0 44px 96px rgba(0,0,0,.85),0 0 40px rgba(212,175,90,.16)}
+.hv-card.main{left:8%;top:9%;width:64%;transform:translateZ(36px)}
+.hv-card.sec{right:0;bottom:7%;width:44%;transform:translateZ(72px);border-color:rgba(212,175,90,.38)}
+.hv-img{aspect-ratio:3/4;overflow:hidden;background:#101014;position:relative}
+.hv-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 56%,rgba(9,9,12,.92) 100%);pointer-events:none}
+.hv-img img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.hv-card:hover .hv-img img{transform:scale(1.06)}
+.hv-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 14px 13px;display:flex;flex-direction:column;gap:2px;z-index:2}
+.hv-cap span{font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ivory)}
+.hv-cap b{font-family:var(--fd);font-size:1.05rem;font-weight:500;color:var(--gold-lt)}
+.hv-tag{position:absolute;top:12px;left:12px;background:var(--gold-grad);color:var(--black);font-size:.54rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;border-radius:999px;z-index:3}
+.hv-card .pcode{position:absolute;top:12px;right:12px;z-index:3}
+
+/* Floating 3D Stat Badge */
+.float-badge{position:absolute;left:-2%;top:42%;transform:translateZ(105px);background:rgba(16,16,20,.88);backdrop-filter:blur(16px);border:1px solid rgba(212,175,90,.42);border-radius:14px;padding:12px 16px;box-shadow:0 24px 50px rgba(0,0,0,.65);z-index:5;pointer-events:none}
+.float-badge b{display:block;font-family:var(--fd);font-size:1.3rem;font-weight:600;color:var(--gold-lt);line-height:1}
+.float-badge span{font-size:.56rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dk-2)}
+
+/* 3D Perspective Reel Strip */
+.strip-zone{padding:36px 0 80px;background:linear-gradient(180deg,#09090C 0%,#0E0E13 100%);border-top:1px solid rgba(212,175,90,.12)}
+.strip-head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.strip-head span{font-size:.62rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.strip-head a{font-size:.64rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ivory);border-bottom:1px solid var(--gold-line);padding-bottom:3px}
+.strip-head a:hover{color:var(--gold-lt);border-color:var(--gold)}
+.strip{display:flex;overflow:hidden;perspective:1200px;mask-image:linear-gradient(90deg,transparent,black 6%,black 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,black 6%,black 94%,transparent)}
+.strip-track{display:flex;gap:24px;animation:mq 50s linear infinite;padding:12px 24px 12px 0;transform-style:preserve-3d}
+.strip:hover .strip-track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.reel-item{flex:none;width:236px;cursor:pointer;position:relative;border-radius:14px;overflow:hidden;background:var(--black-2);border:1px solid rgba(255,255,255,.08);box-shadow:0 22px 48px rgba(0,0,0,.55);transition:transform .45s var(--ease),border-color .3s}
+.reel-item:hover{transform:translateY(-8px) rotateY(-4deg) scale(1.03);border-color:var(--gold)}
+.reel-ph{aspect-ratio:3/4;overflow:hidden;background:#101014;position:relative}
+.reel-ph::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 54%,rgba(9,9,12,.92) 100%);pointer-events:none}
+.reel-ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.reel-item:hover .reel-ph img{transform:scale(1.06)}
+.reel-cap{position:absolute;left:0;right:0;bottom:0;padding:14px 15px 13px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px;z-index:2}
+.reel-cap span{font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.reel-cap b{font-family:var(--fd);font-size:1rem;font-weight:500;color:var(--gold-lt);flex-shrink:0}
+
+/* Standards Strip — WARM IVORY CONTRAST BAND */
+.trust{background:var(--ivory);color:var(--on-lt);padding:76px 0;border-top:1px solid var(--gold-line);border-bottom:1px solid var(--line-lt)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:44px}
+.trust-item{display:flex;flex-direction:column;align-items:flex-start}
+.trust-icon{width:46px;height:46px;border-radius:12px;background:var(--black);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;margin-bottom:18px;box-shadow:0 12px 26px rgba(9,9,12,.14)}
+.trust-icon .ic-s{width:20px;height:20px}
+.trust-item h4{font-family:var(--fd);font-size:1.5rem;font-weight:600;line-height:1.15;color:var(--on-lt);margin-bottom:6px}
+.trust-item p{font-size:.83rem;color:var(--on-lt-2);line-height:1.65;max-width:240px}
+
+/* How It Works — Obsidian 3D Elevation */
+.how{background:var(--black);padding:124px 0;position:relative;overflow:hidden}
+.sec-head-center{text-align:center;max-width:650px;margin:0 auto 70px}
+.sec-head-center .eyebrow{margin-bottom:18px}
+.sec-head-center h2{margin-bottom:16px}
+.sec-head-center p{font-size:.95rem;color:var(--on-dk-2);line-height:1.75}
+.sec-head-center-lt p{color:var(--on-lt-2)}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;perspective:1200px}
+.how-step{position:relative;padding:42px 34px 36px;border-radius:18px;background:linear-gradient(155deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(212,175,90,.16);transform-style:preserve-3d;transition:transform .35s var(--ease),border-color .3s,box-shadow .35s;will-change:transform}
+.how-step:hover{border-color:rgba(212,175,90,.55);box-shadow:0 30px 64px rgba(0,0,0,.6),0 0 36px rgba(212,175,90,.1)}
+.how-num{font-family:var(--fd);font-size:4.2rem;font-weight:400;line-height:.9;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:24px;transform:translateZ(26px)}
+.how-step h3{font-family:var(--fd);font-size:1.85rem;font-weight:500;color:var(--ivory);margin-bottom:12px;transform:translateZ(18px)}
+.how-step p{font-size:.89rem;color:var(--on-dk-2);line-height:1.75;margin-bottom:26px}
+.how-tip{display:inline-flex;align-items:center;gap:8px;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-lt);padding-top:16px;border-top:1px solid var(--line-dk);width:100%}
+
+/* Signature Pieces — WARM IVORY GALLERY BAND + 3D TILT */
+.best{background:var(--ivory);color:var(--on-lt);padding:124px 0}
+.sec-head-split{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;margin-bottom:58px}
+.sec-head-split .eyebrow{margin-bottom:16px}
+.best-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;perspective:1200px}
+.best-card{cursor:pointer;display:flex;flex-direction:column;position:relative;transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .35s;will-change:transform}
+.best-card::after{content:'';position:absolute;inset:0;border-radius:14px;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(241,220,158,.24),transparent 62%);opacity:0;transition:opacity .3s}
+.best-card:hover::after{opacity:1}
+.best-img{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:var(--ivory-2);margin-bottom:16px;box-shadow:0 22px 46px rgba(9,9,12,.14)}
+.best-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.best-card:hover .best-img img{transform:scale(1.06)}
+.best-rank{position:absolute;top:14px;left:14px;background:var(--black);color:var(--gold-lt);border:1px solid rgba(212,175,90,.45);font-size:.6rem;font-weight:800;letter-spacing:.2em;padding:5px 11px;border-radius:999px;z-index:2;transform:translateZ(26px)}
+.best-name{font-family:var(--fd);font-size:1.45rem;font-weight:600;line-height:1.18;color:var(--on-lt);margin-bottom:4px}
+.best-bk{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--on-lt-3);margin-bottom:12px}
+.best-meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid var(--line-lt)}
+.best-meta .rate{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:700;color:var(--on-lt)}
+.best-meta .rate .ic{width:12px;height:12px;fill:var(--gold-dk)}
+.best-meta .pr{font-family:var(--fd);font-size:1.25rem;font-weight:600;color:var(--on-lt)}
+
+/* Zora Match — Obsidian 3D Halo Atelier */
+.match-sec{background:radial-gradient(ellipse 60% 60% at 75% 50%,rgba(212,175,90,.14),transparent 70%),var(--black);padding:128px 0;position:relative;overflow:hidden}
+.match-halo{position:absolute;right:-140px;top:50%;width:540px;height:540px;margin-top:-270px;border-radius:50%;border:1px solid rgba(212,175,90,.18);transform:perspective(900px) rotateX(62deg) rotateZ(0deg);animation:haloSpin 26s linear infinite;pointer-events:none}
+@keyframes haloSpin{to{transform:perspective(900px) rotateX(62deg) rotateZ(360deg)}}
+.match-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:76px;align-items:center;position:relative;z-index:1}
+.match-copy .eyebrow{margin-bottom:20px}
+.match-copy h2{margin-bottom:20px}
+.match-copy p{color:var(--on-dk-2);font-size:.96rem;line-height:1.82;max-width:440px;margin-bottom:38px}
+.match-points{display:flex;flex-direction:column;gap:18px}
+.mpoint{display:flex;align-items:center;gap:14px;font-size:.86rem;font-weight:500;color:var(--ivory)}
+.mpoint .mp-ic{width:34px;height:34px;border-radius:50%;background:var(--gold-soft);border:1px solid var(--gold-line);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+
+.match-card{background:linear-gradient(155deg,rgba(255,255,255,.065),rgba(255,255,255,.02));backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);border:1px solid rgba(212,175,90,.28);border-radius:22px;padding:46px 42px;box-shadow:0 36px 88px rgba(0,0,0,.65);min-width:0}
+.mc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.mc-title{font-family:var(--fd);font-size:1.65rem;font-weight:500;color:var(--ivory)}
+.mc-step{font-size:.62rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-lt)}
+.mc-prog{height:2px;background:rgba(255,255,255,.12);margin-bottom:32px;border-radius:99px;overflow:hidden}
+.mc-prog i{display:block;height:100%;background:var(--gold-grad);transition:width .55s var(--ease)}
+.mc-q{font-family:var(--fd);font-size:2.15rem;font-weight:400;line-height:1.14;margin-bottom:26px;color:var(--ivory)}
+.mc-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mopt{display:flex;align-items:center;gap:14px;padding:17px 17px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);text-align:left;transition:background .25s var(--ease),color .25s,border-color .25s,transform .25s}
+.mopt:hover{background:var(--gold-grad);color:var(--black);border-color:transparent;transform:translateY(-2px)}
+.mopt .em{color:var(--gold-lt);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:color .25s}
+.mopt:hover .em{color:var(--black)}
+.mopt b{display:block;font-size:.86rem;font-weight:700;line-height:1.25}
+.mopt small{display:block;font-size:.72rem;color:var(--on-dk-3);margin-top:2px;transition:color .25s}
+.mopt:hover small{color:rgba(9,9,12,.72)}
+.mc-foot{display:flex;justify-content:space-between;align-items:center;margin-top:26px;padding-top:18px;border-top:1px solid var(--line-dk);font-size:.66rem;color:var(--on-dk-3);letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.mc-back{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-lt)}
+.mc-back:disabled{opacity:.3;cursor:not-allowed}
+.mres{text-align:center}
+.mres-tag{display:inline-block;font-size:.58rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--black);background:var(--gold-grad);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.mres-img{width:210px;aspect-ratio:3/4;object-fit:cover;margin:0 auto 20px;border-radius:12px;border:1px solid var(--gold-line);box-shadow:0 24px 56px rgba(0,0,0,.65);background:#111}
+.mres-name{font-family:var(--fd);font-size:2rem;font-weight:500;line-height:1.12;margin-bottom:8px;color:var(--ivory)}
+.mres-meta{font-size:.82rem;color:var(--on-dk-2);margin-bottom:24px}
+.mres-meta b{color:var(--gold-lt)}
+.mres-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mres-again{margin-top:20px;font-size:.64rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--on-dk-3);border-bottom:1px solid var(--gold-line);padding-bottom:2px}
+.mres-again:hover{color:var(--gold-lt)}
+
+/* ====== THE ARCHIVE / CATALOG + RESTORED 3D SWINGING PRICE HANG TAGS ====== */
+.cat-sec{background:var(--black-2);padding:128px 0}
+.cat-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.cat-head .eyebrow{margin-bottom:16px}
+.cat-head p{color:var(--on-dk-2);font-size:.94rem;margin-top:12px;max-width:480px}
+.cat-count{font-family:var(--fd);font-size:1.6rem;font-style:italic;color:var(--gold-lt);white-space:nowrap}
+
+.filter-bar{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line-dk);margin-bottom:54px}
+.filter-bar::-webkit-scrollbar{display:none}
+.ftab{position:relative;font-size:.7rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dk-3);padding:0 0 16px;white-space:nowrap;flex-shrink:0;transition:color .25s}
+.ftab::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--gold-grad);transform:scaleX(0);transform-origin:left;transition:transform .32s var(--ease)}
+.ftab:hover{color:var(--ivory)}
+.ftab.on{color:var(--gold-lt);font-weight:700}
+.ftab.on::after{transform:scaleX(1)}
+
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 28px;perspective:1300px}
+.card{display:flex;flex-direction:column;cursor:pointer;position:relative;overflow:visible;transform-style:preserve-3d;transition:transform .22s ease-out;will-change:transform}
+.card-vis{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:var(--black-3);margin-bottom:16px;box-shadow:0 22px 48px rgba(0,0,0,.58);border:1px solid rgba(255,255,255,.08);transition:border-color .3s,box-shadow .35s}
+.card-vis::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(241,220,158,.20),transparent 60%);opacity:0;transition:opacity .3s;z-index:2}
+.card:hover .card-vis{border-color:rgba(212,175,90,.65);box-shadow:0 30px 66px rgba(0,0,0,.7),0 0 34px rgba(212,175,90,.12)}
+.card:hover .card-vis::after{opacity:1}
+.card-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s var(--ease),transform .85s var(--ease)}
+.card-img.alt{opacity:0}
+.card:hover .card-img{transform:scale(1.06)}
+.card:hover .card-img.alt{opacity:1}
+.card:hover .card-img.main:not(.solo){opacity:0}
+
+/* Signature Swinging 3D Price Hang Tag (Restored from original design!) */
+.htag{position:absolute;top:-10px;left:16px;z-index:6;transform-origin:top center;animation:swing 3.6s ease-in-out infinite;transform-style:preserve-3d;filter:drop-shadow(0 10px 16px rgba(0,0,0,.55));pointer-events:none}
+@keyframes swing{0%,100%{transform:translateZ(38px) rotate(-5deg)}50%{transform:translateZ(38px) rotate(4deg)}}
+.card:hover .htag{animation-duration:1.3s}
+.htag .string{width:1.5px;height:18px;background:linear-gradient(180deg,var(--ivory),var(--gold));margin:0 auto;border-radius:2px}
+.htag .tagbody{position:relative;background:var(--ivory);color:var(--black);border:1px solid var(--gold);font-family:var(--fd);font-weight:700;font-size:1.02rem;letter-spacing:.03em;padding:7px 14px 7px 24px;border-radius:5px 10px 10px 5px;clip-path:polygon(11px 0,100% 0,100% 100%,11px 100%,0 50%)}
+.htag .tagbody::before{content:'';position:absolute;left:8px;top:50%;transform:translateY(-50%);width:6px;height:6px;border-radius:50%;background:var(--black);box-shadow:inset 0 0 0 1px var(--gold)}
+
+.pcode{display:inline-flex;align-items:center;font-family:var(--fs);font-size:.58rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-lt);background:rgba(9,9,12,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(212,175,90,.55);padding:4px 9px;border-radius:999px;font-variant-numeric:tabular-nums;line-height:1.1;white-space:nowrap;user-select:all;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+.pcode-abs{position:absolute;top:12px;left:12px;z-index:4}
+.pcode-pdp{position:absolute;top:14px;left:14px;z-index:4;font-size:.66rem;padding:6px 12px}
+.card-bl{position:absolute;bottom:12px;left:12px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;z-index:3;max-width:calc(100% - 68px)}
+.card-offer{background:var(--gold-grad);color:var(--black);font-size:.54rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.mres-vis{position:relative;width:210px;margin:0 auto 20px}
+.mres-vis .mres-img{margin:0;width:100%}
+.mres-vis .pcode{position:absolute;bottom:10px;left:10px;z-index:3}
+.ph-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:26px}
+.ph-top .ph-ic{margin-bottom:0}
+.cat-meta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.code-search{position:relative;display:flex;align-items:center}
+.code-search input{width:248px;padding:11px 16px 11px 38px;border-radius:999px;border:1px solid rgba(212,175,90,.28);background:rgba(255,255,255,.045);color:var(--ivory);font-family:var(--fs);font-size:.76rem;font-weight:500;letter-spacing:.04em;outline:none;transition:border-color .25s,background .25s}
+.code-search input::placeholder{color:var(--on-dk-3)}
+.code-search input:focus{border-color:var(--gold);background:rgba(255,255,255,.08)}
+.code-search .cs-ic{position:absolute;left:14px;color:var(--gold);pointer-events:none;font-size:.82rem;line-height:1}
+.cat-empty{grid-column:1/-1;text-align:center;padding:56px 24px;color:var(--on-dk-2);font-family:var(--fd);font-size:1.5rem;font-style:italic}
+.card-cta-photos{position:absolute;top:12px;right:12px;background:rgba(9,9,12,.76);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);color:var(--ivory);font-size:.6rem;font-weight:600;letter-spacing:.08em;padding:5px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:5px;z-index:3}
+.card-cta-photos .ic-s{width:11px;height:11px;color:var(--gold-lt)}
+.card-wa-fab{position:absolute;bottom:12px;right:12px;width:40px;height:40px;border-radius:50%;background:var(--gold-grad);color:var(--black);display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(8px) scale(.92);transition:opacity .3s var(--ease),transform .3s var(--spring);z-index:4;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.card:hover .card-wa-fab{opacity:1;transform:none}
+.card-wa-fab:hover{transform:scale(1.1)}
+.card-wa-fab .ic{width:16px;height:16px}
+.card-body{display:flex;flex-direction:column;flex:1}
+.card-pk{font-size:.58rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.card-name{font-family:var(--fd);font-size:1.38rem;font-weight:500;line-height:1.18;color:var(--ivory);margin-bottom:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-tags{font-size:.7rem;color:var(--on-dk-3);margin-bottom:14px}
+.card-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:11px;border-top:1px solid var(--line-dk)}
+.card-rate{display:inline-flex;align-items:center;gap:4px;font-size:.76rem;font-weight:600;color:var(--ivory)}
+.card-rate .ic{width:11px;height:11px;fill:var(--gold)}
+.card-rate small{color:var(--on-dk-3);font-weight:400}
+.card-go{font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-lt);transition:transform .25s}
+.card:hover .card-go{transform:translateX(4px)}
+
+/* Occasion Tiles */
+.ph-card{display:flex;flex-direction:column;justify-content:space-between;padding:34px 28px;border-radius:16px;background:linear-gradient(155deg,rgba(255,255,255,.045),rgba(212,175,90,.03));border:1px solid rgba(212,175,90,.18);transition:border-color .3s,transform .35s var(--ease),box-shadow .35s}
+.ph-card:hover{border-color:var(--gold);transform:translateY(-5px);box-shadow:0 24px 50px rgba(0,0,0,.5)}
+.ph-ic{width:46px;height:46px;border-radius:12px;background:var(--gold-soft);border:1px solid var(--gold-line);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;margin-bottom:26px}
+.ph-ic .ic-s{width:20px;height:20px}
+.ph-cat{font-size:.58rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.ph-card h3{font-family:var(--fd);font-size:1.62rem;font-weight:500;line-height:1.15;color:var(--ivory);margin-bottom:10px}
+.ph-card p{font-size:.84rem;color:var(--on-dk-2);line-height:1.68;margin-bottom:24px}
+.ph-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line-dk);padding-top:16px;margin-top:auto}
+.ph-pr{font-family:var(--fd);font-size:1.2rem;font-weight:500;color:var(--gold-lt)}
+.ph-cta{font-size:.64rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ivory);border-bottom:1px solid var(--gold-line);padding-bottom:2px}
+.ph-cta:hover{color:var(--gold-lt);border-color:var(--gold)}
+
+.more-wrap{text-align:center;padding:64px 0 0}
+.more-note{display:block;font-family:var(--fd);font-style:italic;font-size:1.3rem;color:var(--on-dk-3);margin-bottom:18px}
+
+/* Before / After — Cinema Gold Frame */
+.drag-sec{background:var(--black);padding:128px 0}
+.ba-slider{position:relative;aspect-ratio:16/9;max-width:1160px;margin:0 auto;border-radius:18px;overflow:hidden;border:1px solid rgba(212,175,90,.35);box-shadow:0 36px 90px rgba(0,0,0,.78),0 0 60px rgba(212,175,90,.07);touch-action:none;cursor:ew-resize;--pos:50%;background:var(--black-2)}
+.ba-layer{position:absolute;inset:0}
+.ba-layer img{width:100%;height:100%;object-fit:cover;display:block;user-select:none}
+.ba-after{clip-path:inset(0 0 0 var(--pos))}
+.ba-tag{position:absolute;top:22px;font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:8px 16px;border-radius:999px;z-index:3;backdrop-filter:blur(12px)}
+.ba-tag.l{left:22px;background:rgba(9,9,12,.76);color:var(--ivory);border:1px solid rgba(255,255,255,.16)}
+.ba-tag.r{right:22px;background:var(--gold-grad);color:var(--black)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:var(--gold-lt);transform:translateX(-50%);z-index:4;box-shadow:0 0 22px rgba(212,175,90,.75)}
+.ba-knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--gold-grad);color:var(--black);display:flex;align-items:center;justify-content:center;gap:2px;box-shadow:0 12px 32px rgba(0,0,0,.55)}
+.ba-knob .ic-s{width:14px;height:14px}
+.ba-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);background:rgba(9,9,12,.82);backdrop-filter:blur(12px);border:1px solid var(--gold-line);color:var(--gold-lt);font-size:.6rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;padding:8px 18px;border-radius:999px;z-index:4;pointer-events:none;transition:opacity .35s}
+.ba-slider.touched .ba-hint{opacity:0}
+
+/* Service Area — WARM IVORY + 3D Obsidian Gold Map */
+.map-sec{background:var(--ivory);color:var(--on-lt);padding:128px 0}
+.map-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:72px;align-items:center;perspective:1300px}
+.map-copy .eyebrow{margin-bottom:18px}
+.map-copy h2{margin-bottom:18px}
+.map-copy>p{color:var(--on-lt-2);font-size:.95rem;line-height:1.8;max-width:440px;margin-bottom:30px}
+.map-copy strong{color:var(--on-lt)}
+.area-chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+.achip{background:var(--white);border:1px solid var(--line-lt);padding:8px 15px;border-radius:999px;font-size:.72rem;font-weight:600;color:var(--on-lt-2);transition:background .22s,color .22s,border-color .22s}
+.achip:hover{background:var(--black);color:var(--gold-lt);border-color:var(--black)}
+.achip.all{background:var(--black);color:var(--gold-lt);border-color:var(--black);font-weight:700}
+.map-free{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;color:var(--on-lt);border-left:2px solid var(--gold-dk);padding:6px 0 6px 14px;margin-bottom:36px}
+.map-stats-row{display:flex;gap:42px;padding-top:26px;border-top:1px solid var(--line-lt)}
+.map-stat-card b{display:block;font-family:var(--fd);font-size:2.2rem;font-weight:600;line-height:1;color:var(--on-lt);margin-bottom:6px}
+.map-stat-card span{font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--on-lt-3)}
+
+.map-vis{position:relative;border-radius:22px;background:radial-gradient(circle at 50% 50%,rgba(212,175,90,.09),transparent 70%),var(--black);border:1px solid rgba(212,175,90,.3);box-shadow:0 34px 76px rgba(9,9,12,.25);padding:34px 26px;min-height:490px;display:flex;align-items:center;justify-content:center;overflow:hidden;transform:rotateY(-4deg) rotateX(2deg);transition:transform .5s var(--ease)}
+.map-vis:hover{transform:rotateY(0) rotateX(0)}
+.map-vis::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(212,175,90,.12) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
+.map-svg{width:100%;height:auto;display:block;position:relative;z-index:1}
+.map-city{position:absolute;top:24px;left:24px;display:inline-flex;align-items:center;gap:8px;background:var(--gold-grad);color:var(--black);font-size:.6rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:7px 14px;border-radius:999px;z-index:3}
+.riv-lbl{position:absolute;top:22%;right:8%;font-family:var(--fd);font-style:italic;font-size:1.1rem;color:var(--gold-lt);opacity:.7;transform:rotate(-7deg);z-index:2}
+.map-route{stroke-dasharray:6 6;animation:dash 34s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-800}}
+.mpin{position:absolute;display:flex;flex-direction:column;align-items:center;z-index:2;transform:translate(-50%,-100%);cursor:pointer}
+.mpin:hover{z-index:6}
+.mpin-tooltip{position:absolute;bottom:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);background:var(--ivory);color:var(--black);padding:9px 14px;border-radius:8px;border:1px solid var(--gold);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.mpin:hover .mpin-tooltip{opacity:1;transform:translateX(-50%) translateY(0)}
+.mpin-tooltip b{display:block;font-size:.74rem;font-weight:700}
+.mpin-tooltip small{font-size:.62rem;color:#555;text-transform:uppercase;letter-spacing:.06em}
+.mpin .lbl{background:rgba(16,16,20,.9);border:1px solid rgba(212,175,90,.28);color:var(--ivory);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:6px;white-space:nowrap;transition:background .22s,color .22s}
+.mpin:hover .lbl{background:var(--gold-grad);color:var(--black);border-color:transparent}
+.mpin .dot{width:9px;height:9px;border-radius:50%;background:var(--gold-lt);box-shadow:0 0 14px rgba(212,175,90,.9)}
+.mpin .rip{position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);width:18px;height:18px;border-radius:50%;border:1px solid rgba(212,175,90,.75);opacity:0;animation:rip 2.5s ease-out infinite}
+@keyframes rip{0%{transform:translateX(-50%) scale(.5);opacity:.7}100%{transform:translateX(-50%) scale(2.4);opacity:0}}
+.map-legend{position:absolute;bottom:20px;right:20px;background:rgba(12,12,16,.86);backdrop-filter:blur(12px);border:1px solid rgba(212,175,90,.22);border-radius:12px;padding:12px 16px;z-index:3;font-size:.64rem}
+.map-legend b{display:block;font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:8px}
+.map-legend-item{display:flex;align-items:center;gap:8px;margin-bottom:5px;color:var(--on-dk-2)}
+.map-legend-item:last-child{margin:0}
+.map-legend-item i{width:7px;height:7px;border-radius:50%;display:block}
+
+/* Reviews — Obsidian Gold Stars */
+.testi{background:var(--black);padding:124px 0}
+.testi-controls{display:flex;gap:10px;flex-shrink:0}
+.t-nav{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.05);border:1px solid var(--gold-line);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;transition:background .25s,color .25s}
+.t-nav:hover{background:var(--gold-grad);color:var(--black);border-color:transparent}
+.testi-track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:8px}
+.testi-track::-webkit-scrollbar{display:none}
+.testi-card{flex:0 0 400px;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(212,175,90,.025));border:1px solid rgba(212,175,90,.16);border-radius:18px;padding:38px 34px 32px;scroll-snap-align:start;display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
+.testi-card:hover{border-color:rgba(212,175,90,.55);transform:translateY(-4px)}
+.testi-qmark{font-family:var(--fd);font-size:4.2rem;line-height:.55;color:rgba(212,175,90,.35);margin-bottom:16px;user-select:none}
+.testi-stars{display:flex;gap:3px;margin-bottom:16px;color:var(--gold)}
+.testi-stars .ic{width:13px;height:13px}
+.testi-text{font-family:var(--fd);font-size:1.36rem;font-weight:400;font-style:italic;line-height:1.58;color:var(--ivory);margin-bottom:28px;flex:1}
+.testi-user{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line-dk);padding-top:18px}
+.testi-av{width:40px;height:40px;border-radius:50%;background:var(--gold-grad);color:var(--black);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.7rem;flex-shrink:0}
+.testi-info b{display:block;font-size:.84rem;font-weight:700;color:var(--ivory)}
+.testi-info small{color:var(--on-dk-3);font-size:.72rem}
+.testi-verified{font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-lt);margin-left:auto;font-weight:700}
+
+/* Zora Circle — WARM IVORY + Interactive 3D Metallic Gold-Black VIP Card */
+.loyal{background:var(--ivory);color:var(--on-lt);padding:124px 0}
+.loyal-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch;perspective:1300px}
+.ticket{position:relative;border-radius:22px;background:var(--white);border:1px solid rgba(158,123,47,.38);box-shadow:0 24px 56px rgba(9,9,12,.1);display:grid;grid-template-columns:206px 1fr;overflow:hidden}
+.tk-amt{padding:42px 24px;border-right:1.5px dashed rgba(158,123,47,.35);display:flex;flex-direction:column;justify-content:center;gap:10px;text-align:center;background:linear-gradient(160deg,#FAF7F0,#EFE9DA)}
+.tk-amt b{font-family:var(--fd);font-size:2.35rem;font-weight:600;line-height:1.05;background:linear-gradient(125deg,#7E5E1A,#C9A24B);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tk-amt span{font-size:.62rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--on-lt-3)}
+.tk-det{padding:40px 36px;display:flex;flex-direction:column;justify-content:center}
+.tk-badge{font-size:.6rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-dk);margin-bottom:14px}
+.tk-det h3{font-family:var(--fd);font-size:2.05rem;font-weight:500;line-height:1.1;margin-bottom:12px;color:var(--on-lt)}
+.tk-det h3 em{font-style:italic;color:var(--gold-dk)}
+.tk-det p{color:var(--on-lt-2);font-size:.88rem;line-height:1.75;margin-bottom:26px}
+.tk-det strong{color:var(--on-lt)}
+
+.vipcard{position:relative;border-radius:22px;background:linear-gradient(135deg,#201D16 0%,#09090C 46%,#1A1710 100%);border:1px solid rgba(212,175,90,.55);color:var(--ivory);padding:42px;overflow:hidden;box-shadow:0 32px 76px rgba(9,9,12,.38);display:flex;flex-direction:column;transform-style:preserve-3d;transition:transform .18s ease-out;will-change:transform}
+.vipcard::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,70%) var(--gy,25%),rgba(242,222,159,.28),transparent 58%);opacity:.55;transition:opacity .3s}
+.vipcard::after{content:'';position:absolute;top:0;bottom:0;width:110px;background:linear-gradient(90deg,transparent,rgba(242,222,159,.18),transparent);transform:skewX(-22deg);left:-140px;animation:shine 5.2s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%{left:-140px}45%,100%{left:130%}}
+.vip-top,.vip-perks,.vip-foot{position:relative;z-index:2;transform:translateZ(24px)}
+.vip-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+.vip-brand{font-family:var(--fd);font-weight:600;font-size:1.75rem;letter-spacing:.22em;line-height:1;color:var(--gold-lt)}
+.vip-brand small{display:block;font-family:var(--fs);font-size:.54rem;font-weight:700;letter-spacing:.36em;color:var(--on-dk-3);margin-top:6px}
+.vip-chip{width:46px;height:32px;border-radius:5px;background:var(--gold-grad);position:relative;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.vip-chip::before{content:'';position:absolute;inset:6px 8px;border:1px solid rgba(9,9,12,.38);border-radius:2px}
+.vip-perks{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
+.vip-perks li{display:flex;gap:12px;align-items:flex-start;font-size:.86rem;color:var(--on-dk-2);line-height:1.55}
+.vip-perks li::before{content:'◆';color:var(--gold);font-size:.6rem;margin-top:5px;flex-shrink:0}
+.vip-foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(212,175,90,.24);padding-top:22px}
+.vip-num{font-family:var(--fd);letter-spacing:.2em;color:var(--gold-lt);font-size:1.1rem;margin-bottom:4px}
+.vip-note{font-size:.7rem;color:var(--on-dk-3)}
+
+/* The Zora Promise — Obsidian + 3D Gold Watermark */
+.promise{background:radial-gradient(ellipse 65% 55% at 50% 50%,rgba(212,175,90,.10),transparent 72%),var(--black);padding:132px 0;position:relative;overflow:hidden}
+.promise::after{content:'ZORA';position:absolute;bottom:-58px;left:50%;transform:translateX(-50%);font-family:var(--fd);font-weight:400;font-size:clamp(8rem,24vw,22rem);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(212,175,90,.11);pointer-events:none;user-select:none;letter-spacing:.12em}
+.promise-in{display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:start;position:relative;z-index:1}
+.promise-copy .eyebrow{margin-bottom:20px}
+.promise-copy h2{margin-bottom:22px}
+.promise-copy p{color:var(--on-dk-2);font-size:.96rem;line-height:1.82;max-width:440px}
+.pr-list{border-top:1px solid rgba(212,175,90,.24)}
+.pr-item{display:grid;grid-template-columns:56px 1fr;gap:22px;padding:32px 0;border-bottom:1px solid var(--line-dk)}
+.pr-num{font-family:var(--fd);font-size:2rem;font-weight:400;color:var(--gold-lt);line-height:1.05}
+.pr-item h3{font-family:var(--fd);font-size:1.68rem;font-weight:500;color:var(--ivory);margin-bottom:8px}
+.pr-item p{font-size:.88rem;color:var(--on-dk-2);line-height:1.75}
+
+/* Estimator + FAQ */
+.ef-sec{background:var(--black-2);padding:128px 0}
+.ef-grid{display:grid;grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);gap:78px;align-items:start}
+.est-card{border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(212,175,90,.025));border:1px solid rgba(212,175,90,.28);backdrop-filter:blur(24px);box-shadow:0 32px 76px rgba(0,0,0,.58);overflow:hidden}
+.est-top{padding:36px 36px 26px;border-bottom:1px solid var(--line-dk)}
+.est-top .eyebrow{margin-bottom:12px}
+.est-top h3{font-family:var(--fd);font-size:2.1rem;font-weight:500;color:var(--ivory);margin-bottom:6px}
+.est-top p{font-size:.84rem;color:var(--on-dk-3)}
+.est-body{padding:32px 36px 36px}
+.efield{margin-bottom:24px}
+.elbl{display:block;font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+/* Single clean select arrow (native dark picker only — guaranteed zero double chevron on every browser) */
+.esel{width:100%;padding:14px 16px;border:1px solid rgba(212,175,90,.24);border-radius:10px;background-color:rgba(255,255,255,.05);color-scheme:dark;font-family:var(--fs);font-size:.88rem;font-weight:600;color:var(--ivory);cursor:pointer;outline:none;transition:border-color .2s,background-color .2s}
+.esel option,.esel optgroup{background:#121216;color:#F7F4EC}
+.esel:hover,.esel:focus{border-color:var(--gold);background-color:rgba(255,255,255,.08)}
+.eadd{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid transparent;cursor:pointer;margin-bottom:8px;transition:background .22s,border-color .22s}
+.eadd:last-child{margin-bottom:0}
+.eadd:hover{background:rgba(255,255,255,.06)}
+.eadd:has(input:checked){background:var(--gold-soft);border-color:var(--gold-line)}
+.eadd .l{display:flex;align-items:center;gap:12px;font-weight:500;font-size:.85rem;color:var(--ivory)}
+.eadd input{width:15px;height:15px;accent-color:var(--gold);cursor:pointer}
+.eadd .p{font-size:.78rem;font-weight:700;color:var(--gold-lt)}
+.etotal{background:var(--black);border:1px solid rgba(212,175,90,.3);border-radius:14px;padding:30px 26px;margin-top:26px;text-align:center}
+.etotal .lb{font-size:.6rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.etotal .val{font-family:var(--fd);font-size:3.3rem;font-weight:500;line-height:1.05;margin:8px 0 8px;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.etotal .brk{font-size:.76rem;color:var(--on-dk-3);margin-bottom:24px}
+.etotal .brk b{color:var(--ivory)}
+.ebtn{width:100%}
+
+.faq-side .eyebrow{margin-bottom:18px}
+.faq-side .sec-title{margin-bottom:36px}
+.faq-list{border-top:1px solid rgba(212,175,90,.28)}
+.faq-item{border-bottom:1px solid var(--line-dk)}
+.faq-q{width:100%;text-align:left;padding:24px 0;font-family:var(--fd);font-size:1.45rem;font-weight:400;color:var(--ivory);display:flex;justify-content:space-between;align-items:center;gap:20px;transition:color .2s}
+.faq-q:hover{color:var(--gold-lt)}
+.faq-ic{width:28px;height:28px;display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0;transition:transform .34s var(--ease)}
+.faq-item.open .faq-ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;opacity:0;transition:max-height .4s var(--ease),opacity .3s,padding .3s;color:var(--on-dk-2);font-size:.9rem;line-height:1.78;padding-right:36px}
+.faq-item.open .faq-a{max-height:260px;opacity:1;padding-bottom:24px}
+
+/* Footer */
+.foot{background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(212,175,90,.12),transparent 70%),#060608;color:var(--ivory);padding:128px 0 40px;position:relative;overflow:hidden;border-top:1px solid rgba(212,175,90,.18)}
+.foot-cta{text-align:center;max-width:780px;margin:0 auto 56px}
+.foot-cta .eyebrow{margin-bottom:20px}
+.foot-cta h2{font-family:var(--fd);font-weight:400;font-size:clamp(2.8rem,5.6vw,4.8rem);line-height:1.02;color:var(--ivory);margin-bottom:20px}
+.foot-cta h2 em{font-style:italic;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.foot-cta p{color:var(--on-dk-2);font-size:.96rem;line-height:1.78;max-width:500px;margin:0 auto 36px}
+.foot-cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.fsocial{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin:0 0 80px;padding-bottom:64px;border-bottom:1px solid var(--line-dk)}
+.soc{display:inline-flex;align-items:center;gap:8px;color:var(--on-dk-3);font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;transition:color .25s}
+.soc:hover{color:var(--gold-lt)}
+.soc .ic{width:14px;height:14px}
+
+.fgrid{display:grid;grid-template-columns:1.45fr 1fr 1fr 1.35fr;gap:48px;margin-bottom:68px}
+.flogo{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.flogo img{height:40px;width:auto;object-fit:contain;border-radius:50%;border:1.5px solid rgba(212,175,90,.65);box-shadow:0 0 22px rgba(212,175,90,.2);flex-shrink:0}
+.flogo b{font-family:var(--fd);font-size:1.48rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;display:block;line-height:1;color:var(--ivory)}
+.flogo small{display:block;font-size:.54rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+.fdesc{color:var(--on-dk-3);font-size:.86rem;line-height:1.78;max-width:300px}
+.fh{font-size:.62rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.flinks{list-style:none;display:flex;flex-direction:column;gap:12px}
+.flinks a,.flinks span{color:var(--on-dk-2);font-size:.86rem;transition:color .2s,padding-left .2s;display:inline-flex;align-items:center;gap:8px}
+.flinks a:hover{color:var(--gold-lt);padding-left:4px}
+.hotline{border-radius:14px;background:rgba(212,175,90,.06);border:1px solid rgba(212,175,90,.28);padding:24px;margin-bottom:18px;position:relative}
+.hotline::after{content:'24×7';position:absolute;top:18px;right:18px;font-size:.56rem;font-weight:800;letter-spacing:.18em;color:var(--black);background:var(--gold-grad);padding:4px 9px;border-radius:999px}
+.hotline small{display:block;font-size:.58rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--on-dk-3);margin-bottom:8px}
+.hotline a.num{font-family:var(--fd);font-size:2rem;font-weight:500;letter-spacing:.04em;color:var(--gold-lt);display:block;line-height:1.1}
+.hotline .hsub{font-size:.72rem;color:var(--on-dk-3);margin-top:6px}
+.fcontact-mini{display:flex;flex-direction:column;gap:11px}
+.fcontact-mini a{display:inline-flex;align-items:center;gap:9px;color:var(--on-dk-2);font-size:.82rem;transition:color .2s}
+.fcontact-mini a:hover{color:var(--gold-lt)}
+.fcontact-mini .ic,.fcontact-mini .ic-s{width:14px;height:14px;color:var(--gold)}
+
+.fbot{border-top:1px solid var(--line-dk);padding-top:26px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:.74rem;color:var(--on-dk-3)}
+.fbot a{color:var(--gold-lt);font-weight:600;border-bottom:1px solid var(--gold-line);padding-bottom:1px}
+.fcredit{margin-top:10px;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-dk-3)}
+.fcredit b{color:var(--gold-lt);font-weight:600}
+
+/* PDP Fullscreen Modal */
+.pdp{position:fixed;inset:0;background:var(--black);z-index:9999;overflow-y:auto;transform:translateY(102%);transition:transform .5s var(--ease)}
+.pdp.open{transform:none}
+.pdp-bar{position:sticky;top:0;background:rgba(9,9,12,.94);backdrop-filter:blur(18px);border-bottom:1px solid rgba(212,175,90,.2);height:74px;display:flex;align-items:center;z-index:10}
+.pdp-bar-in{display:flex;justify-content:space-between;align-items:center;width:100%;gap:16px}
+.pdp-close{display:inline-flex;align-items:center;gap:10px;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ivory)}
+.pdp-close i{width:34px;height:34px;border-radius:50%;background:var(--gold-soft);border:1px solid var(--gold-line);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;font-style:normal}
+.pdp-body{display:grid;grid-template-columns:46% 1fr;gap:64px;padding:48px 0 88px;align-items:start}
+.pgal{position:sticky;top:106px}
+.pgal-frame{position:relative;border-radius:16px;background:var(--black-2);border:1px solid rgba(212,175,90,.2);display:flex;align-items:center;justify-content:center;overflow:hidden;aspect-ratio:3/4;max-height:76vh;width:100%;box-shadow:0 30px 76px rgba(0,0,0,.7)}
+.pgal-main{width:100%;height:100%;object-fit:contain;transition:opacity .22s}
+.pgal-thumbs{display:flex;gap:10px;margin-top:14px;overflow-x:auto;scrollbar-width:none}
+.pgal-thumbs img{width:68px;height:88px;border-radius:8px;object-fit:cover;cursor:pointer;opacity:.45;border:1px solid transparent;transition:opacity .22s,border-color .22s}
+.pgal-thumbs img.on,.pgal-thumbs img:hover{opacity:1;border-color:var(--gold)}
+.pinfo .ptag{display:inline-block;font-size:.6rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--black);background:var(--gold-grad);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.pname{font-family:var(--fd);font-size:clamp(2.3rem,4vw,3.3rem);font-weight:500;line-height:1.06;color:var(--ivory);margin-bottom:14px}
+.prat{display:flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;margin-bottom:24px;color:var(--ivory)}
+.prat .ic{width:13px;height:13px;fill:var(--gold)}
+.prat small{color:var(--on-dk-3);font-weight:400}
+.pprice-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line-dk);padding-top:24px;margin-bottom:22px}
+.pprice{font-family:var(--fd);font-size:2.8rem;font-weight:500;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;line-height:1}
+.pmrp{color:var(--on-dk-3);text-decoration:line-through;font-size:.95rem}
+.psave{background:var(--gold-soft);border:1px solid var(--gold-line);color:var(--gold-lt);font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.palert{display:flex;gap:12px;align-items:flex-start;border-left:2px solid var(--gold);background:rgba(212,175,90,.06);border-radius:0 10px 10px 0;padding:16px 18px;font-size:.84rem;color:var(--on-dk-2);line-height:1.68;margin-bottom:30px}
+.palert strong{color:var(--gold-lt)}
+.pacts{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin-bottom:44px}
+.psec{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 18px;display:flex;align-items:center;gap:14px}
+.psec::after{content:'';flex:1;height:1px;background:var(--line-dk)}
+.pinc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:11px 20px;margin-bottom:38px}
+.pinc li{display:flex;gap:9px;align-items:flex-start;font-size:.84rem;color:var(--on-dk-2);line-height:1.55}
+.pinc li::before{content:'◆';color:var(--gold);font-size:.55rem;margin-top:6px;flex-shrink:0}
+.pdesc{color:var(--on-dk-2);line-height:1.82;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid var(--line-dk);padding:22px 24px;margin-bottom:38px;font-size:.9rem}
+.pspecs{width:100%;border-collapse:collapse;border-top:1px solid var(--gold-line)}
+.pspecs th,.pspecs td{padding:14px 8px;text-align:left;font-size:.84rem;border-bottom:1px solid var(--line-dk)}
+.pspecs th{color:var(--on-dk-3);font-weight:600;width:36%;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase}
+.pspecs td{color:var(--ivory);font-weight:500}
+
+/* Floating Utilities */
+.fab-wa{position:fixed;right:26px;bottom:26px;height:48px;z-index:850;display:inline-flex;align-items:center;gap:10px;background:var(--gold-grad);color:var(--black);font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:0 22px;border-radius:999px;box-shadow:0 14px 36px rgba(0,0,0,.55),0 0 24px rgba(212,175,90,.25);transition:transform .28s var(--spring)}
+.fab-wa:hover{transform:translateY(-3px) scale(1.03)}
+.fab-wa .ic{width:14px;height:14px}
+.btt{position:fixed;right:26px;bottom:88px;width:44px;height:44px;border-radius:50%;background:rgba(16,16,20,.9);backdrop-filter:blur(14px);border:1px solid var(--gold-line);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;z-index:850;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .28s,transform .28s,background .2s,color .2s}
+.btt.show{opacity:1;transform:none;pointer-events:auto}
+.btt:hover{background:var(--gold-grad);color:var(--black);border-color:transparent}
+
+.mob-bar{position:fixed;bottom:0;left:0;right:0;background:rgba(9,9,12,.94);backdrop-filter:blur(20px);border-top:1px solid rgba(212,175,90,.22);padding:10px 14px;z-index:880;display:none;gap:10px}
+.mob-bar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px;border-radius:999px;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.mob-bar a small{font-size:.56rem;font-weight:500;letter-spacing:.06em;opacity:.76;text-transform:none}
+.mob-bar .mc{background:rgba(255,255,255,.07);border:1px solid rgba(212,175,90,.28);color:var(--ivory)}
+.mob-bar .mwa{background:var(--gold-grad);color:var(--black)}
+
+@media(prefers-reduced-motion:reduce){
+  .orbit-a,.orbit-b,.orb,.htag,.strip-track,.match-halo,.vipcard::after{animation:none!important}
+}
+
+/* Responsive */
+@media(max-width:1120px){
+  .wrap{padding:0 26px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .best-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:980px){
+  .nav-links{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:44px;padding-bottom:68px}
+  .hero-3d{max-width:500px;margin:0 auto;width:100%}
+  .how-grid,.match-grid,.map-grid,.ef-grid,.promise-in,.pdp-body,.loyal-grid{grid-template-columns:1fr;gap:42px}
+  .map-vis{transform:none}
+  .pgal{position:static}
+  .trust-grid{grid-template-columns:repeat(2,1fr);gap:32px}
+  .fgrid{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media(max-width:760px){
+  .announce{font-size:.58rem;letter-spacing:.08em;padding:0 36px 0 12px}
+  .announce .an-hide{display:none}
+  .wrap{padding:0 18px}
+  .hero{padding-top:132px}
+  body.hide-announce .hero{padding-top:98px}
+  .hero h1{font-size:clamp(2.7rem,11vw,3.9rem)}
+  .hero-stats{gap:24px 32px}
+  .stage-3d{max-width:340px;aspect-ratio:1/1.05}
+  .float-badge{display:none}
+  .orb-gold-lg{width:54px;height:54px}
+  .orb-obsidian{width:44px;height:44px}
+  .orb-ivory{width:38px;height:38px}
+  .orb-gold-sm{width:24px;height:24px}
+  .how,.best,.match-sec,.cat-sec,.drag-sec,.map-sec,.testi,.loyal,.promise,.ef-sec{padding:84px 0}
+  .foot{padding:86px 0 36px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:32px 14px}
+  .cat-meta{width:100%;justify-content:space-between}
+  .code-search{flex:1;min-width:190px}
+  .code-search input{width:100%}
+  .htag .tagbody{font-size:.88rem;padding:6px 11px 6px 20px}
+  .match-card{padding:30px 22px}
+  .mc-opts,.mres-btns,.pacts,.pinc{grid-template-columns:1fr}
+  .ticket{grid-template-columns:1fr}
+  .tk-amt{border-right:none;border-bottom:1.5px dashed rgba(158,123,47,.35);padding:26px 20px}
+  .tk-det{padding:26px 20px}
+  .map-vis{min-height:360px;padding:24px 12px}
+  .map-legend{bottom:10px;right:10px;padding:10px 12px}
+  .map-stats-row{gap:26px}
+  .testi-card{flex:0 0 300px;padding:30px 24px}
+  .mob-bar{display:flex}
+  .fab-wa{display:none}
+  .btt{bottom:84px;right:16px;width:40px;height:40px}
+  body{padding-bottom:74px}
+  .fbot{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:560px){
+  .fgrid{grid-template-columns:1fr}
+  .hero-ctas{flex-direction:column;align-items:stretch;gap:14px}
+  .hero-ctas .btn{width:100%}
+  .hero-ctas .btn-link{align-self:center}
+  .best-grid,.grid{grid-template-columns:1fr;gap:34px}
+  .trust-grid{grid-template-columns:1fr;gap:28px}
+  .est-top,.est-body{padding:26px 20px}
+  .etotal{padding:26px 18px}
+  .pdp-body{padding:28px 0 60px;gap:30px}
+  .reel-item{width:206px}
+}
+@media(max-width:420px){
+  .wrap{padding:0 16px}
+  .nav-in{gap:10px}
+  .nav-logo{gap:9px}
+  .nav-logo img{height:34px}
+  .nav-name{font-size:1.12rem;letter-spacing:.08em}
+  .nav-wa{padding:9px 13px;font-size:.62rem}
+}
+</style>
+</head>
+<body id="top">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13 22v-8h3l.5-4H13V7.5A1.5 1.5 0 0 1 14.5 6H17V2h-3a5 5 0 0 0-5 5v3H6v4h3v8Z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M17.5 3h3.2l-7.1 8.1L22 21h-6.5l-5.1-6.1L4.6 21H1.4l7.6-8.7L2 3h6.6l4.6 5.5Zm-1.1 16h1.8L7.7 4.9H5.8Z"/></symbol>
+  <symbol id="i-th" viewBox="0 0 24 24"><path d="M12 2C7.1 2 4 5.6 4 10.3c0 4.9 3.2 8.4 7.7 8.4 3.9 0 6.5-2.2 6.5-5.4 0-2.5-1.7-4.2-4.5-4.6-.3-1.6-1.4-2.5-3.1-2.5-1.4 0-2.6.7-3.3 1.9l1.6 1c.4-.7 1-1.1 1.7-1.1.9 0 1.5.5 1.7 1.4-.9.1-1.8.3-2.6.6-1.4.5-2.2 1.5-2.2 2.8 0 1.6 1.3 2.7 3 2.7 1.9 0 3.2-1.2 3.4-3.1 1.5.4 2.4 1.3 2.4 2.6 0 1.9-1.8 3.2-4.6 3.2-3.4 0-5.9-2.7-5.9-7 0-4.2 2.3-6.9 6.2-6.9 4 0 6.3 2.6 6.4 6.1h1.8C20.1 6.5 17.1 2 12 2Zm-1.4 12.7c-.8 0-1.4-.5-1.4-1.2 0-.8.6-1.3 1.6-1.6.7-.2 1.4-.4 2.1-.4-.1 1.9-1 3.2-2.3 3.2Z"/></symbol>
+  <symbol id="i-g" viewBox="0 0 24 24"><path d="M21.35 11.1H12v2.9h5.35c-.5 2.4-2.6 3.7-5.35 3.7a5.7 5.7 0 1 1 0-11.4c1.45 0 2.76.52 3.78 1.38l2.17-2.17A8.9 8.9 0 0 0 12 3a9 9 0 1 0 0 18c5.2 0 8.85-3.65 8.85-8.8 0-.6-.05-1.1-.15-1.6Z"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M2 18h20l-2-11-5 4-3-6-3 6-5-4-2 11z"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 24 24"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="14" r="7"/><path d="M9 4h6l2 3-5 3-5-3 2-3z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.22" y1="19.78" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.78" y2="4.22"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+</svg>
+
+<div class="scroll-progress" id="scrollProg"></div>
+
+<div class="announce" id="announce">
+  <span>Open 24×7 <span class="an-hide">· Kanpur Atelier</span></span>
+  <span>·</span>
+  <span><b id="slotCount">3 slots</b> remaining today<span class="an-hide"> — book before 4 PM for same-day setup</span></span>
+  <a href="#catalog">View Archive</a>
+  <button class="close" aria-label="Dismiss announcement" onclick="document.getElementById('announce').style.display='none';document.body.classList.add('hide-announce')"><svg class="ic-s" style="width:13px;height:13px"><use href="#i-close"/></svg></button>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="nav-logo">
+      <img src="logo.png" alt="Zora Events logo">
+      <span class="nav-brand"><span class="nav-name">Zora Events</span><span class="nav-city">Kanpur</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#catalog">Archive</a>
+      <a href="#match">Zora Match</a>
+      <a href="#transform">Before / After</a>
+      <a href="#areas">Areas</a>
+      <a href="#estimate">Estimate</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="nav-wa" href="#" data-wa target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
+  </div>
+</nav>
+
+<header class="hero" id="heroStageWrap">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-meta"><i></i>Kanpur · 24×7 Luxury Decor Atelier</div>
+        <h1>Celebrations <em>sculpted in gold.</em></h1>
+        <p class="hero-sub">Bespoke balloon arches, sculptural backdrops &amp; candlelit styling across Kanpur. <strong>Every photo is real client work — zero stock, zero AI renders.</strong></p>
+        <div class="hero-ctas">
+          <a href="#match" class="btn btn-gold"><svg class="ic-s"><use href="#i-spark"/></svg>Find My Setup</a>
+          <a href="#catalog" class="btn-link">Explore Archive →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hst"><b>500+</b><span>Events done</span></div>
+          <div class="hst"><b>4.9</b><span>Avg rating</span></div>
+          <div class="hst"><b>3 hrs</b><span>Setup time</span></div>
+          <div class="hst"><b>24×7</b><span>Always open</span></div>
+        </div>
+      </div>
+      <div class="hero-3d">
+        <div class="stage-3d" id="stage3d">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="orb orb-gold-lg"></div>
+          <div class="orb orb-gold-sm"></div>
+          <div class="orb orb-ivory"></div>
+          <div class="orb orb-obsidian"></div>
+          <div class="deck-frame"></div>
+          <div class="hv-card main" onclick="openPDPByName('Grand Half Arch Luxury')">
+            <span class="hv-tag">Grand Edition</span>
+            <span class="pcode">ZR-BD22</span>
+            <div class="hv-img"><img src="assets/decorations/Birthday/10000-20000/HA-1/1.jpeg" alt="Grand Half Arch Luxury setup in Kanpur"></div>
+            <div class="hv-cap"><span>Grand Half Arch</span><b>₹XXXX</b></div>
+          </div>
+          <div class="hv-card sec" onclick="openPDPByName('Fairy Lights Baby Shower Arch')">
+            <span class="pcode">ZR-BS09</span>
+            <div class="hv-img"><img src="assets/decorations/baby-shower/7000-15000/GBR-1/1.jpeg" alt="Fairy Lights Baby Shower Arch setup in Kanpur"></div>
+            <div class="hv-cap"><span>Oh Baby Ring</span><b>₹XXXX</b></div>
+          </div>
+          <div class="float-badge"><b>4.9 ★</b><span>Photo-Match Verified</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="strip-zone">
+    <div class="wrap strip-head">
+      <span>Photographed by our own crew · Real Kanpur homes</span>
+      <a href="#catalog">Browse full archive →</a>
+    </div>
+    <div class="strip"><div class="strip-track" id="stripTrack"></div></div>
+  </div>
+</header>
+
+<section class="trust rv">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item"><div class="trust-icon"><svg class="ic-s"><use href="#i-cam"/></svg></div><h4>Photo-Match Promise</h4><p>Exact installation from our own archive arrives at your venue.</p></div>
+      <div class="trust-item"><div class="trust-icon"><svg class="ic-s"><use href="#i-truck"/></svg></div><h4>Complimentary Delivery</h4><p>Free delivery &amp; setup across every Kanpur locality.</p></div>
+      <div class="trust-item"><div class="trust-icon"><svg class="ic-s"><use href="#i-bolt"/></svg></div><h4>Same-Day Setup</h4><p>Reserve before 4 PM and we compose it the same evening.</p></div>
+      <div class="trust-item"><div class="trust-icon"><svg class="ic-s"><use href="#i-clock"/></svg></div><h4>Open 24×7</h4><p>Early haldi or midnight surprise — our crew is ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="how rv" id="how"><div class="wrap">
+  <div class="sec-head-center">
+    <span class="eyebrow">The Process</span>
+    <h2 class="sec-title">Three calm steps to <em>pure elegance.</em></h2>
+    <p>From your first WhatsApp message to the final photograph, every detail is crafted in-house.</p>
+  </div>
+  <div class="how-grid">
+    <div class="how-step" data-tilt="6">
+      <div class="how-num">01</div>
+      <h3>Share your space</h3>
+      <p>Send a quick photograph of your wall or room on WhatsApp with your occasion, colour mood, and budget. We reply with tailored real options.</p>
+      <div class="how-tip">Replies in minutes · 24×7</div>
+    </div>
+    <div class="how-step" data-tilt="6">
+      <div class="how-num">02</div>
+      <h3>We compose &amp; install</h3>
+      <p>Our stylists arrive well ahead of guests. Arches anchored, florals balanced, warm lighting placed — with spotless cleanup before leaving.</p>
+      <div class="how-tip">Full packaging cleanup included</div>
+    </div>
+    <div class="how-step" data-tilt="6">
+      <div class="how-num">03</div>
+      <h3>Step in &amp; celebrate</h3>
+      <p>Walk into an editorial-grade backdrop ready for portraits. Confirm you love every detail, then settle the balance effortlessly.</p>
+      <div class="how-tip">Pay balance after setup</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="best rv" id="bestsellers"><div class="wrap">
+  <div class="sec-head-split">
+    <div>
+      <span class="eyebrow eyebrow-lt">Signature Pieces</span>
+      <h2 class="sec-title sec-title-lt" style="margin-top:16px">This week's <em>most-loved.</em></h2>
+    </div>
+    <a href="#catalog" class="btn-link btn-link-lt">View All Designs →</a>
+  </div>
+  <div class="best-grid" id="bestGrid"></div>
+</div></section>
+
+<section class="match-sec" id="match">
+  <div class="match-halo"></div>
+  <div class="wrap match-grid">
+    <div class="match-copy rv">
+      <span class="eyebrow">Zora Match</span>
+      <h2 class="sec-title">Skip the scroll.<br><em>Answer three questions.</em></h2>
+      <p>Tell us the occasion, budget comfort, and mood — we instantly surface the closest real installation from our Kanpur archive. No forms, no sign-ups.</p>
+      <div class="match-points">
+        <div class="mpoint"><span class="mp-ic"><svg class="ic-s" style="width:15px;height:15px"><use href="#i-clock"/></svg></span>Takes about 15 seconds</div>
+        <div class="mpoint"><span class="mp-ic"><svg class="ic-s" style="width:15px;height:15px"><use href="#i-cam"/></svg></span>Matched to a real photographed setup</div>
+        <div class="mpoint"><span class="mp-ic"><svg class="ic" style="width:14px;height:14px"><use href="#i-wa"/></svg></span>One tap to confirm on WhatsApp</div>
+      </div>
+    </div>
+    <div class="match-card rv" id="matchCard"></div>
+  </div>
+</section>
+
+<section class="cat-sec" id="catalog"><div class="wrap">
+  <div class="cat-head rv">
+    <div>
+      <span class="eyebrow">The Archive</span>
+      <h2 class="sec-title">Every look, shot inside a <em>real Kanpur home.</em></h2>
+      <p>No stock imagery, no AI renders. Tap any card to open the full photo album.</p>
+    </div>
+    <div class="cat-meta"><div class="code-search"><span class="cs-ic">⌕</span><input type="search" id="codeSearch" placeholder="Find code e.g. ZR-BD01" aria-label="Search by design code or name" oninput="onSearchInput(this.value)"></div><div class="cat-count" id="catCount">77 designs</div></div>
+  </div>
+  <div class="filter-bar" id="filterBar"></div>
+  <div class="grid" id="grid"></div>
+  <div class="more-wrap" id="moreWrap" style="display:none">
+    <span class="more-note">More curated installations inside the archive</span>
+    <button class="btn btn-glass" id="moreBtn" onclick="showAllCards()">Show more designs</button>
+  </div>
+</div></section>
+
+<section class="drag-sec rv" id="transform"><div class="wrap">
+  <div class="sec-head-center">
+    <span class="eyebrow">The Zora Effect</span>
+    <h2 class="sec-title">Drag across — <em>see the shift.</em></h2>
+    <p>The exact same room before our crew arrived and after. Two honest photographs, one golden hairline.</p>
+  </div>
+  <div class="ba-slider" id="baSlider">
+    <div class="ba-layer ba-before">
+      <img src="assets/before-after/A.jpeg" alt="Room before Zora Events decoration">
+      <span class="ba-tag l">Before · Simple Room</span>
+    </div>
+    <div class="ba-layer ba-after">
+      <img id="baImg" src="assets/before-after/B.jpeg" alt="Room after Zora Events decoration" draggable="false">
+      <span class="ba-tag r">After · Zora Events</span>
+    </div>
+    <div class="ba-line"><div class="ba-knob"><svg class="ic-s"><use href="#i-chev-l"/></svg><svg class="ic-s"><use href="#i-chev-r"/></svg></div></div>
+    <div class="ba-hint">Drag to compare</div>
+  </div>
+</div></section>
+
+<section class="map-sec rv" id="areas"><div class="wrap map-grid">
+  <div class="map-copy">
+    <span class="eyebrow eyebrow-lt">Service Area</span>
+    <h2 class="sec-title sec-title-lt">Poora Kanpur,<br><em>we arrive everywhere.</em></h2>
+    <p>From Swaroop Nagar to Panki — day or midnight, our installation team is <strong>available 24×7</strong>. Book before 4 PM for same-day setup.</p>
+    <div class="area-chips" id="areaChips"></div>
+    <div class="map-free">Complimentary delivery &amp; setup — zero distance charges</div>
+    <div class="map-stats-row">
+      <div class="map-stat-card"><b>16+</b><span>Localities</span></div>
+      <div class="map-stat-card"><b>500+</b><span>Deliveries</span></div>
+      <div class="map-stat-card"><b>24×7</b><span>Available</span></div>
+    </div>
+  </div>
+  <div class="map-vis">
+    <div class="map-city"><svg class="ic-s" style="width:12px;height:12px"><use href="#i-pin"/></svg>Kanpur Studio</div>
+    <span class="riv-lbl">Ganga ji</span>
+    <svg class="map-svg" viewBox="0 0 520 430" fill="none">
+      <path d="M78 150 C 60 96, 128 52, 196 62 C 250 30, 342 34, 396 72 C 462 88, 490 150, 468 208 C 486 268, 440 330, 378 348 C 330 396, 226 402, 168 368 C 96 356, 52 300, 66 240 C 50 202, 60 172, 78 150 Z" fill="rgba(212,175,90,.04)" stroke="rgba(212,175,90,.42)" stroke-width="1.3" stroke-dasharray="5 5"/>
+      <path d="M40 118 C 150 88, 300 74, 500 96" stroke="rgba(247,244,236,.12)" stroke-width="16" stroke-linecap="round"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M40 118 C 150 88, 300 74, 500 96;M40 122 C 150 92, 300 78, 500 100;M40 118 C 150 88, 300 74, 500 96"/></path>
+      <path d="M40 134 C 150 104, 300 90, 500 112" stroke="rgba(247,244,236,.07)" stroke-width="6" stroke-linecap="round"/>
+      <path class="map-route" d="M256 216 Q 200 180, 150 160" stroke="rgba(212,175,90,.55)" stroke-width="1.2"/>
+      <path class="map-route" d="M256 216 Q 320 240, 380 260" stroke="rgba(241,220,158,.45)" stroke-width="1.2"/>
+      <path class="map-route" d="M256 216 Q 240 280, 200 340" stroke="rgba(212,175,90,.38)" stroke-width="1.2"/>
+      <circle cx="256" cy="216" r="5" fill="#F1DC9E"><animate attributeName="r" values="5;8;5" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="256" cy="216" r="14" fill="none" stroke="rgba(212,175,90,.5)" stroke-width="1"><animate attributeName="r" values="14;28;14" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.4s" repeatCount="indefinite"/></circle>
+    </svg>
+    <div class="mpin" style="left:47%;top:41%"><div class="mpin-tooltip"><b>Swaroop Nagar</b><small>~25 min reach</small></div><span class="lbl">Swaroop Nagar</span><span class="dot"></span><span class="rip"></span></div>
+    <div class="mpin" style="left:66%;top:47%"><div class="mpin-tooltip"><b>Civil Lines</b><small>~20 min reach</small></div><span class="lbl">Civil Lines</span><span class="dot"></span><span class="rip"></span></div>
+    <div class="mpin" style="left:30%;top:53%"><div class="mpin-tooltip"><b>Kakadeo</b><small>~30 min reach</small></div><span class="lbl">Kakadeo</span><span class="dot"></span><span class="rip"></span></div>
+    <div class="mpin" style="left:52%;top:72%"><div class="mpin-tooltip"><b>Kidwai Nagar</b><small>~35 min reach</small></div><span class="lbl">Kidwai Nagar</span><span class="dot"></span><span class="rip"></span></div>
+    <div class="mpin" style="left:18%;top:38%"><div class="mpin-tooltip"><b>Kalyanpur</b><small>~40 min reach</small></div><span class="lbl">Kalyanpur</span><span class="dot"></span><span class="rip"></span></div>
+    <div class="mpin" style="left:73%;top:66%"><div class="mpin-tooltip"><b>Govind Nagar</b><small>~28 min reach</small></div><span class="lbl">Govind Nagar</span><span class="dot"></span><span class="rip"></span></div>
+    <div class="mpin" style="left:16%;top:70%"><div class="mpin-tooltip"><b>Panki</b><small>~45 min reach</small></div><span class="lbl">Panki</span><span class="dot"></span><span class="rip"></span></div>
+    <div class="map-legend">
+      <b>Reach Time</b>
+      <div class="map-legend-item"><i style="background:#F1DC9E"></i> Under 30 min</div>
+      <div class="map-legend-item"><i style="background:#C49E48"></i> 30–40 min</div>
+      <div class="map-legend-item"><i style="background:#7A5E1F"></i> 40+ min</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="testi rv" id="testi"><div class="wrap">
+  <div class="sec-head-split">
+    <div>
+      <span class="eyebrow">Client Notes</span>
+      <h2 class="sec-title" style="margin-top:16px">500+ happy homes. <em>Unedited reviews.</em></h2>
+    </div>
+    <div class="testi-controls">
+      <button class="t-nav" aria-label="Previous review" onclick="scrollTesti(-1)"><svg class="ic-s"><use href="#i-chev-l"/></svg></button>
+      <button class="t-nav" aria-label="Next review" onclick="scrollTesti(1)"><svg class="ic-s"><use href="#i-chev-r"/></svg></button>
+    </div>
+  </div>
+  <div class="testi-track" id="testiTrack"></div>
+</div></section>
+
+<section class="loyal rv" id="loyal"><div class="wrap">
+  <div class="sec-head-center sec-head-center-lt">
+    <span class="eyebrow eyebrow-lt">Zora Circle</span>
+    <h2 class="sec-title sec-title-lt">Celebrate more, <em>save more.</em></h2>
+  </div>
+  <div class="loyal-grid">
+    <div class="ticket">
+      <div class="tk-amt"><b>₹500 + ₹500</b><span>Both sides save</span></div>
+      <div class="tk-det">
+        <span class="tk-badge">Referral Privilege</span>
+        <h3>Refer a friend, <em>you both save.</em></h3>
+        <p>Share our name with a friend. On their first booking they receive <strong>₹500 off</strong>, and on your next celebration you receive <strong>₹500 off</strong>.</p>
+        <a href="#" data-wa class="btn-link btn-link-lt" style="align-self:flex-start" target="_blank" rel="noopener">Get Referral Code →</a>
+      </div>
+    </div>
+    <div class="vipcard" data-tilt="12">
+      <div class="vip-top">
+        <div class="vip-brand">ZORA<small>Gold Circle</small></div>
+        <div class="vip-chip"></div>
+      </div>
+      <ul class="vip-perks">
+        <li>Priority booking slots — including peak festive dates</li>
+        <li>Locked-in seasonal pricing across celebrations</li>
+        <li>Private first look at upcoming setups &amp; themes</li>
+      </ul>
+      <div class="vip-foot">
+        <div>
+          <div class="vip-num">ZORA · 9214 · 7788 · 44</div>
+          <div class="vip-note">Automatic invitation after 3+ bookings.</div>
+        </div>
+        <a href="#" data-wa class="btn btn-gold" style="padding:12px 22px" target="_blank" rel="noopener">VIP Enquiries</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="promise rv"><div class="wrap"><div class="promise-in">
+  <div class="promise-copy">
+    <span class="eyebrow">The Zora Promise</span>
+    <h2 class="sec-title">If it doesn't match the photo, <em>we make it right.</em></h2>
+    <p>Most studios share borrowed references and deliver something else. We photograph our own installations — the exact piece you select is the exact piece crafted at your venue.</p>
+  </div>
+  <div class="pr-list">
+    <div class="pr-item"><div class="pr-num">01</div><div><h3>Photo-match assurance</h3><p>Identical balloons, identical colour harmony, identical scale. If anything falls short, our team refines it on-site without debate.</p></div></div>
+    <div class="pr-item"><div class="pr-num">02</div><div><h3>Price locked on WhatsApp</h3><p>The quote confirmed on chat is the exact amount you pay. Zero hidden distance charges anywhere in Kanpur.</p></div></div>
+    <div class="pr-item"><div class="pr-num">03</div><div><h3>Spotless handover</h3><p>Design, installation, and complete cleanup of packing material before we depart — leaving only the celebration behind.</p></div></div>
+  </div>
+</div></div></section>
+
+<section class="ef-sec" id="estimate"><div class="wrap ef-grid">
+  <div class="est-card rv">
+    <div class="est-top">
+      <span class="eyebrow">Quick Quote</span>
+      <h3>Build your estimate</h3>
+      <p>Instant guidance in 10 seconds — final quote confirmed on WhatsApp.</p>
+    </div>
+    <div class="est-body">
+      <div class="efield"><label class="elbl" for="fEv">Event type</label>
+        <select id="fEv" class="esel" onchange="calcEst()">
+          <optgroup label="Birthday"><option value="2500" selected>Birthday Essential — ₹2,500</option><option value="3000">Birthday Standard — ₹3,000</option><option value="7000">Birthday Premium — ₹7,000</option><option value="15000">Birthday Grand — ₹15,000</option></optgroup>
+          <optgroup label="Baby Shower"><option value="2000">Baby Shower Basic — ₹2,000</option><option value="2500">Baby Shower Standard — ₹2,500</option><option value="7000">Baby Shower Grand — ₹7,000</option><option value="15000">Baby Shower Luxury — ₹15,000</option></optgroup>
+          <optgroup label="More"><option value="4500">Anniversary Room Surprise — ₹4,500</option><option value="3000">Haldi Decoration — ₹3,000</option><option value="5500">Sangeet Stage — ₹5,500</option><option value="2500">Car Decoration — ₹2,500</option></optgroup>
+        </select>
+      </div>
+      <div class="efield"><label class="elbl" for="fVn">Venue</label>
+        <select id="fVn" class="esel" onchange="calcEst()">
+          <option value="0" selected>Home / Living room — Free</option><option value="1200">Rooftop / Terrace — +₹1,200</option><option value="2800">Banquet hall / Hotel — +₹2,800</option><option value="3500">Outdoor lawn — +₹3,500</option>
+        </select>
+      </div>
+      <div class="efield" style="margin-bottom:0"><span class="elbl">Curated add-ons</span>
+        <label class="eadd"><span class="l"><input type="checkbox" class="addon" data-p="1200" data-l="Custom Neon Sign" onchange="calcEst()">Custom neon LED sign</span><span class="p">+₹1,200</span></label>
+        <label class="eadd"><span class="l"><input type="checkbox" class="addon" data-p="1500" data-l="10x Helium Bouquets" onchange="calcEst()">10× helium bouquets</span><span class="p">+₹1,500</span></label>
+        <label class="eadd"><span class="l"><input type="checkbox" class="addon" data-p="2200" data-l="Fresh Rose Garlands" onchange="calcEst()">Fresh rose garlands</span><span class="p">+₹2,200</span></label>
+        <label class="eadd"><span class="l"><input type="checkbox" class="addon" data-p="900" data-l="Cold Pyro Sparklers" onchange="calcEst()">Cold pyro sparklers</span><span class="p">+₹900</span></label>
+      </div>
+      <div class="etotal">
+        <div class="lb">Estimated Investment</div>
+        <div class="val" id="ePrice">₹2,500</div>
+        <div class="brk">Base <b id="eBase">₹2,500</b> · Venue <b id="eVn">Free</b> · Extras <b id="eAd">None</b></div>
+        <a class="btn btn-gold ebtn" id="eWA" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Lock Price on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="faq-side rv" id="faq">
+    <span class="eyebrow">Straight Answers</span>
+    <h2 class="sec-title">Questions clients <em>ask most.</em></h2>
+    <div class="faq-list">
+      <div class="faq-item open"><button class="faq-q" onclick="tFaq(this)">Will my setup look exactly like the photo?<span class="faq-ic"><svg class="ic-s"><use href="#i-plus"/></svg></span></button><div class="faq-a">Haan — yehi hamara photo-match promise hai. Every photograph belongs to our own crew, captured right after installation. No Pinterest references, no AI renders.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="tFaq(this)">What are your timings?<span class="faq-ic"><svg class="ic-s"><use href="#i-plus"/></svg></span></button><div class="faq-a">Hum 24×7 available hain — from a 2 AM midnight surprise to an early morning haldi. Book before 4 PM for same-day setup on packages under ₹7,000; reserve Grand &amp; Luxury looks 2 days prior.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="tFaq(this)">Do you charge extra for my area in Kanpur?<span class="faq-ic"><svg class="ic-s"><use href="#i-plus"/></svg></span></button><div class="faq-a">Never. Delivery and installation are complimentary across every locality — Swaroop Nagar, Civil Lines, Kakadeo, Kidwai Nagar, Kalyanpur, Panki, Cantt, and beyond.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="tFaq(this)">Can I customise colours, names, or themes?<span class="faq-ic"><svg class="ic-s"><use href="#i-plus"/></svg></span></button><div class="faq-a">Bilkul. Balloon colour customisation is complimentary. Custom names, number foils, neon signage, and props can be tailored directly on WhatsApp.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="tFaq(this)">How do I pay — is there an advance?<span class="faq-ic"><svg class="ic-s"><use href="#i-plus"/></svg></span></button><div class="faq-a">A small token reserves your slot; the remaining balance is settled after setup completion once you are delighted with the result. UPI or cash both welcome.</div></div>
+    </div>
+  </div>
+</div></section>
+
+<footer class="foot" id="footer"><div class="wrap">
+  <div class="foot-cta rv">
+    <span class="eyebrow">Begin Planning</span>
+    <h2>Ready to craft something <em>unforgettable?</em></h2>
+    <p>Send a photograph of your room on WhatsApp — we reply with the exact setup, final quote &amp; timing within minutes, any hour of the day.</p>
+    <div class="foot-cta-btns">
+      <a class="btn btn-gold" href="#" data-wa target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Book on WhatsApp</a>
+      <a class="btn btn-glass" href="tel:+919214778844"><svg class="ic-s"><use href="#i-phone"/></svg>9214-778844</a>
+    </div>
+  </div>
+  <div class="fsocial rv">
+    <a class="soc" href="https://instagram.com/zoraevents.kanpur" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg>Instagram</a>
+    <a class="soc" href="https://facebook.com/zoraeventskanpur" target="_blank" rel="noopener"><svg class="ic"><use href="#i-fb"/></svg>Facebook</a>
+    <a class="soc" href="https://www.google.com/search?q=Zora+Events+Kanpur" target="_blank" rel="noopener"><svg class="ic"><use href="#i-g"/></svg>Google Reviews</a>
+    <a class="soc" href="https://x.com/zoraevents_knp" target="_blank" rel="noopener"><svg class="ic"><use href="#i-x"/></svg>X · @zoraevents_knp</a>
+    <a class="soc" href="https://threads.net/@zoraevents.kanpur" target="_blank" rel="noopener"><svg class="ic"><use href="#i-th"/></svg>Threads</a>
+  </div>
+  <div class="fgrid">
+    <div>
+      <div class="flogo"><img src="logo.png" alt="Zora Events logo"><span><b>Zora Events</b><small>Kanpur Studio</small></span></div>
+      <p class="fdesc">Birthdays, baby showers, welcome-baby homecomings, anniversaries and weddings — designed, installed and photographed by our own Kanpur crew.</p>
+    </div>
+    <div>
+      <div class="fh">Occasions</div>
+      <ul class="flinks">
+        <li><a href="#catalog" onclick="switchCat('birthday')">Birthday decoration</a></li>
+        <li><a href="#catalog" onclick="switchCat('babyshower')">Baby shower decor</a></li>
+        <li><a href="#catalog" onclick="switchCat('welcomebaby')">Welcome baby</a></li>
+        <li><a href="#catalog" onclick="switchCat('anniversary')">Anniversary rooms</a></li>
+        <li><a href="#catalog" onclick="switchCat('wedding')">Wedding &amp; haldi</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="fh">Localities</div>
+      <ul class="flinks">
+        <li><span>Swaroop Nagar &amp; Civil Lines</span></li>
+        <li><span>Kakadeo &amp; Geeta Nagar</span></li>
+        <li><span>Kidwai Nagar &amp; Yashoda Nagar</span></li>
+        <li><span>Kalyanpur &amp; Panki</span></li>
+        <li><span>+ All Kanpur areas</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="fh">Contact</div>
+      <div class="hotline">
+        <small>Booking Hotline</small>
+        <a class="num" href="tel:+919214778844">9214-778844</a>
+        <div class="hsub">+91 · Kanpur, Uttar Pradesh · Open 24×7</div>
+      </div>
+      <div class="fcontact-mini">
+        <a href="#" data-wa target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp consultation</a>
+        <a href="mailto:ZoraEventsPlanner@gmail.com"><svg class="ic-s"><use href="#i-mail"/></svg>ZoraEventsPlanner@gmail.com</a>
+        <a href="https://instagram.com/zoraevents.kanpur" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg>DM @zoraevents.kanpur</a>
+      </div>
+    </div>
+  </div>
+  <div class="fbot">
+    <div>
+      <span>© 2026 Zora Events Kanpur · 100% Photo-Match Assurance · Open 24×7</span>
+      <div class="fcredit">Design &amp; Code by <b>Naman Singh</b></div>
+    </div>
+    <a href="#" data-wa target="_blank" rel="noopener">Start WhatsApp Chat →</a>
+  </div>
+</div></footer>
+
+<div class="pdp" id="pdp" role="dialog" aria-modal="true" aria-labelledby="pName">
+  <div class="pdp-bar"><div class="wrap pdp-bar-in">
+    <button class="pdp-close" onclick="closePDP()"><i>←</i> All Designs</button>
+    <a href="#" target="_blank" rel="noopener" class="nav-wa" id="pdpBarWa"><svg class="ic"><use href="#i-wa"/></svg>Book Now</a>
+  </div></div>
+  <div class="wrap pdp-body">
+    <div class="pgal">
+      <div class="pgal-frame"><span class="pcode pcode-pdp" id="pgCode">ZR-BD01</span><img class="pgal-main" id="pgMain" src="" alt="Decoration setup preview"></div>
+      <div class="pgal-thumbs" id="pgThumbs"></div>
+    </div>
+    <div class="pinfo">
+      <span class="ptag" id="pTag">Package</span>
+      <h2 class="pname" id="pName">Design</h2>
+      <div class="prat"><svg class="ic"><use href="#i-star"/></svg><span id="pRat">4.9</span><small id="pRatT">(120 reviews) · 45 booked</small></div>
+      <div class="pprice-row"><span class="pprice" id="pPrice">₹XXXX</span><del class="pmrp" id="pMrp" style="display:none"></del><span class="psave" id="pSave" style="display:none"></span></div>
+      <div class="palert"><svg class="ic-s" style="width:17px;height:17px;margin-top:2px;color:var(--gold)"><use href="#i-clock"/></svg><span><strong>Same-day setup:</strong> reserve before 4 PM and we style it today, anywhere in Kanpur. Midnight surprises — call us 24×7.</span></div>
+      <div class="pacts">
+        <a href="#" target="_blank" rel="noopener" class="btn btn-gold" id="pWa" style="width:100%"><svg class="ic"><use href="#i-wa"/></svg>Book on WhatsApp</a>
+        <a href="tel:+919214778844" class="btn btn-glass" style="width:100%"><svg class="ic-s"><use href="#i-phone"/></svg>Call Studio</a>
+      </div>
+      <h3 class="psec">What's Included</h3><ul class="pinc" id="pInc"></ul>
+      <h3 class="psec">About This Look</h3><p class="pdesc" id="pDesc"></p>
+      <h3 class="psec">Specifications</h3><table class="pspecs" id="pSpecs"></table>
+    </div>
+  </div>
+</div>
+
+<div class="mob-bar">
+  <a href="tel:+919214778844" class="mc">Call Studio<small>24×7 hotline</small></a>
+  <a href="#" data-wa target="_blank" rel="noopener" class="mwa">WhatsApp<small>Instant reply</small></a>
+</div>
+<a href="#" data-wa target="_blank" rel="noopener" class="fab-wa"><svg class="ic"><use href="#i-wa"/></svg><span>Chat with Stylist</span></a>
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><svg class="ic-s"><use href="#i-up"/></svg></button>
+
+<script>
+/* SHELL: scroll bar, sticky nav, 3D hero parallax & interactive tilt */
+addEventListener('scroll',function(){
+  var h=document.documentElement,st=h.scrollTop,sh=h.scrollHeight-h.clientHeight;
+  document.getElementById('scrollProg').style.width=(sh>0?(st/sh*100):0)+'%';
+  document.getElementById('btt').classList.toggle('show',st>420);
+  document.getElementById('nav').classList.toggle('sc',scrollY>20);
+},{passive:true});
+var slots=3;
+setInterval(function(){
+  if(slots>1&&Math.random()>.65){
+    slots--;
+    var sc=document.getElementById('slotCount');
+    if(sc)sc.textContent=slots+' slot'+(slots>1?'s':'');
+  }
+},32000);
+/* 3D Hero Stage Pointer Parallax */
+(function(){
+  var wrap=document.getElementById('heroStageWrap'),stage=document.getElementById('stage3d');
+  if(!wrap||!stage||!matchMedia('(pointer:fine)').matches)return;
+  wrap.addEventListener('mousemove',function(e){
+    var r=wrap.getBoundingClientRect();
+    var px=(e.clientX-r.left)/r.width-.5;
+    var py=(e.clientY-r.top)/r.height-.5;
+    stage.style.setProperty('--ry',(px*18-4).toFixed(2)+'deg');
+    stage.style.setProperty('--rx',(-py*14+3).toFixed(2)+'deg');
+  });
+  wrap.addEventListener('mouseleave',function(){
+    stage.style.setProperty('--ry','-8deg');
+    stage.style.setProperty('--rx','4deg');
+  });
+})();
+/* 3D Card Tilt + Moving Gold Glare */
+function bindTilt(el,deg){
+  if(!el||el.dataset.tiltBound||!matchMedia('(pointer:fine)').matches)return;
+  el.dataset.tiltBound='1';
+  var d=+(deg||el.dataset.tilt||8);
+  el.addEventListener('mousemove',function(e){
+    var r=el.getBoundingClientRect();
+    var px=(e.clientX-r.left)/r.width;
+    var py=(e.clientY-r.top)/r.height;
+    el.style.transform='rotateX('+((0.5-py)*d*2).toFixed(2)+'deg) rotateY('+((px-0.5)*d*2).toFixed(2)+'deg) translateY(-4px)';
+    el.style.setProperty('--gx',(px*100).toFixed(1)+'%');
+    el.style.setProperty('--gy',(py*100).toFixed(1)+'%');
+  });
+  el.addEventListener('mouseleave',function(){el.style.transform=''});
+}
+function bindAllTilts(){
+  document.querySelectorAll('[data-tilt]').forEach(function(el){bindTilt(el,+el.dataset.tilt)});
+  document.querySelectorAll('.card,.best-card').forEach(function(el){bindTilt(el,7)});
+}
+</script>
+<script>
+/* DATA + APP */
+var S=[
+/* ====== BIRTHDAY 2000-3000 (Real Photos) ====== */
+{c:'birthday',code:'ZR-BD01',pk:'Essential',pr:'₹XXXX',pn:92000,name:'Birthday Foil Arch',desc:'Shiny foil balloon full arch \u2014 perfect for any home birthday. Cheerful & photo-ready!',tags:['Budget Friendly','Foil Arch'],r:4.8,rv:94,bk:36,root:'decorations',pf:'Birthday/2000-3000',ps:'FA-1',ph:4,style:'Full Arch',colors:'Multicolor Foil',best:'All Ages',time:'1.5\u20132 Hours'},
+{c:'birthday',code:'ZR-BD02',pk:'Essential',pr:'₹XXXX',pn:55200,offer:'Top Rated',name:'Birthday Half Frame I',desc:'Half balloon frame \u2014 simple, elegant & great for selfies. Colorful organic balloons.',tags:['Popular','Selfie Friendly'],r:4.9,rv:132,bk:59,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-1',ph:3,style:'Half Frame',colors:'Multicolor',best:'Home Parties',time:'1\u20132 Hours'},
+{c:'birthday',code:'ZR-BD03',pk:'Essential',pr:'₹XXXX',pn:20,name:'Simple Birthday Balloon',desc:'Clean single-color balloon wall. Minimal, cheerful & space-saving for intimate birthdays.',tags:['Minimal','Budget'],r:4.6,rv:42,bk:16,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-2',ph:1,style:'Balloon Wall',colors:'Pastel Single',best:'Small Spaces',time:'1 Hour'},
+{c:'birthday',code:'ZR-BD04',pk:'Essential',pr:'₹XXXX',pn:55200,name:'Birthday Half Arch Classic',desc:'Classic half-arch balloon garland. Luxe look without needing a large space.',tags:['Home Perfect','Classic'],r:4.8,rv:110,bk:50,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-3',ph:2,style:'Half Arch',colors:'Multicolor',best:'Home Parties',time:'1.5 Hours'},
+{c:'birthday',code:'ZR-BD05',pk:'Essential',pr:'₹XXXX',pn:27600,name:'Birthday Corner Setup',desc:'Compact balloon corner decoration \u2014 great for small rooms & tight spaces.',tags:['Compact','Cozy'],r:4.7,rv:56,bk:21,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-4',ph:2,style:'Corner Setup',colors:'Bright Mix',best:'Small Rooms',time:'1 Hour'},
+{c:'birthday',code:'ZR-BD06',pk:'Essential',pr:'₹XXXX',pn:55200,name:'Birthday Pastel Half Frame',desc:'Soft pastel half-frame with foil number balloons. Dreamy & gentle for all ages.',tags:['Pastel','Dreamy'],r:4.8,rv:72,bk:28,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-5',ph:3,style:'Pastel Frame',colors:'Pastel Mix',best:'Girls & Kids',time:'1.5 Hours'},
+{c:'birthday',code:'ZR-BD07',pk:'Essential',pr:'₹XXXX',pn:92000,offer:'Hot Deal',name:'Birthday Neon Frame',desc:'Vibrant neon-color balloon frame \u2014 energetic & bold. Perfect for evening birthday parties.',tags:['Neon','Night Party'],r:4.7,rv:86,bk:34,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-6',ph:4,style:'Neon Frame',colors:'Neon Multicolor',best:'Evening Parties',time:'1.5\u20132 Hours'},
+{c:'birthday',code:'ZR-BD08',pk:'Essential',pr:'₹XXXX',pn:27600,name:'Birthday Fun Wall',desc:'Bright fun balloon wall for birthday celebrations. Kids love it!',tags:['Kids Favourite','Fun'],r:4.8,rv:64,bk:25,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-7',ph:2,style:'Balloon Wall',colors:'Bright Multicolor',best:'Kids Birthdays',time:'1 Hour'},
+{c:'birthday',code:'ZR-BD09',pk:'Essential',pr:'₹XXXX',pn:55200,name:'Birthday Theme Wall',desc:'Themed balloon wall with mix of latex & foil balloons. Totally customizable colors.',tags:['Customizable','Theme Party'],r:4.7,rv:52,bk:20,root:'decorations',pf:'Birthday/2000-3000',ps:'HF-8',ph:3,style:'Theme Wall',colors:'Multicolor Mix',best:'All Occasions',time:'1.5 Hours'},
+/* ====== BIRTHDAY 7000-10000 (Real Photos) ====== */
+{c:'birthday',code:'ZR-BD10',pk:'Premium',pr:'₹XXXX',pn:97000,offer:'Premium',name:'Premium Birthday Half Frame',desc:'Luxury organic half-frame with chrome & pastel balloons. Large-scale, stunning statement piece.',tags:['Premium','Large Setup'],r:4.9,rv:94,bk:40,root:'decorations',pf:'Birthday/7000-10000',ps:'HF-1',ph:4,style:'Premium Half Frame',colors:'Chrome + Organic',best:'Premium Parties',time:'3\u20134 Hours'},
+{c:'birthday',code:'ZR-BD11',pk:'Premium',pr:'₹XXXX',pn:97000,name:'Premium Birthday Backdrop',desc:'Grand premium balloon backdrop wall \u2014 rich colors & elaborate organic balloon clusters.',tags:['Grand','Organic'],r:4.8,rv:76,bk:31,root:'decorations',pf:'Birthday/7000-10000',ps:'HF-2',ph:3,style:'Premium Wall',colors:'Premium Multicolor',best:'All Ages',time:'3 Hours'},
+{c:'birthday',code:'ZR-BD12',pk:'Premium',pr:'₹XXXX',pn:97000,name:'Premium Full Arch',desc:'Spectacular premium full arch \u2014 lush organic balloons in premium palette. The ultimate statement.',tags:['Full Arch','Spectacular'],r:4.9,rv:106,bk:46,root:'decorations',pf:'Birthday/7000-10000',ps:'HF-3',ph:4,style:'Full Arch Premium',colors:'Rich Organic',best:'Milestone Birthdays',time:'3\u20134 Hours'},
+{c:'birthday',code:'ZR-BD13',pk:'Premium',pr:'₹XXXX',pn:97000,name:'Premium Half Arch Gold',desc:'Elegant premium half-arch with gold accents. Larger & more elaborate \u2014 luxury statement wall.',tags:['Premium Half Arch','Gold'],r:4.9,rv:86,bk:37,root:'decorations',pf:'Birthday/7000-10000',ps:'HF-4',ph:3,style:'Premium Half Arch',colors:'Gold + Organic',best:'All Occasions',time:'3 Hours'},
+{c:'birthday',code:'ZR-BD14',pk:'Premium',pr:'₹XXXX',pn:97000,name:'Premium Birthday Theme',desc:'Elaborate themed premium balloon setup. Custom colors, chrome accents & organic clusters.',tags:['Premium Theme','Grand'],r:4.8,rv:62,bk:25,root:'decorations',pf:'Birthday/7000-10000',ps:'HF-5',ph:3,style:'Premium Theme',colors:'Chrome + Organic',best:'Theme Birthdays',time:'3\u20134 Hours'},
+{c:'birthday',code:'ZR-BD15',pk:'Premium',pr:'₹XXXX',pn:58200,name:'Birthday Ring Arch I',desc:'Full balloon ring arch \u2014 complete circle of colorful organic balloons. Dramatic entrance.',tags:['Ring Arch','Grand Look'],r:4.8,rv:96,bk:44,root:'decorations',pf:'Birthday/7000-10000',ps:'Ring-1',ph:3,style:'Full Ring Arch',colors:'Multicolor Organic',best:'All Ages',time:'3 Hours'},
+{c:'birthday',code:'ZR-BD16',pk:'Premium',pr:'₹XXXX',pn:58200,name:'Birthday Ring Arch II',desc:'Premium ring variant \u2014 compact & stunning. Perfect for intimate milestone birthday setups.',tags:['Ring','Compact'],r:4.7,rv:40,bk:15,root:'decorations',pf:'Birthday/7000-10000',ps:'Ring-2',ph:1,style:'Ring Arch',colors:'Organic Mix',best:'Home Parties',time:'2.5 Hours'},
+{c:'birthday',code:'ZR-BD17',pk:'Premium',pr:'₹XXXX',pn:58200,offer:'Most Loved',name:'Birthday Ring Arch III',desc:'Beautiful ring arch with different color palette for a fresh look. Premium organic balloons.',tags:['Most Popular','Ring'],r:4.9,rv:116,bk:54,root:'decorations',pf:'Birthday/7000-10000',ps:'Ring-3',ph:3,style:'Full Ring Arch',colors:'Premium Organic',best:'All Celebrations',time:'3 Hours'},
+{c:'birthday',code:'ZR-BD18',pk:'Premium',pr:'₹XXXX',pn:97000,name:'Birthday Gold Ring Arch',desc:'Gold & pastel ring arch. Luxurious shimmer in every photo.',tags:['Gold','Luxury Ring'],r:4.9,rv:70,bk:31,root:'decorations',pf:'Birthday/7000-10000',ps:'Ring-4',ph:3,style:'Gold Ring Arch',colors:'Gold + Pastel',best:'Premium Parties',time:'3 Hours'},
+{c:'birthday',code:'ZR-BD19',pk:'Premium',pr:'₹XXXX',pn:97000,name:'Birthday Chrome Ring Arch',desc:'Pastel chrome ring arch. Soft yet spectacular \u2014 every photo looks stunning.',tags:['Chrome','Pastel'],r:4.8,rv:82,bk:35,root:'decorations',pf:'Birthday/7000-10000',ps:'Ring-5',ph:4,style:'Pastel Ring Arch',colors:'Pastel Chrome',best:'Teens & Adults',time:'3 Hours'},
+{c:'birthday',code:'ZR-BD20',pk:'Premium',pr:'₹XXXX',pn:58200,name:'Birthday Bold Ring Arch',desc:'Bold multicolor ring arch. Maximum visual impact for grand celebration photos.',tags:['Bold','Grand'],r:4.8,rv:64,bk:27,root:'decorations',pf:'Birthday/7000-10000',ps:'Ring-6',ph:3,style:'Ring Arch Bold',colors:'Bold Multicolor',best:'Grand Parties',time:'3 Hours'},
+/* ====== BIRTHDAY 10000-20000 (Real Photos) ====== */
+{c:'birthday',code:'ZR-BD21',pk:'Grand',pr:'₹XXXX',pn:910000,offer:'Luxury',name:'Double Arch Grand Setup',desc:'Two premium balloon arches \u2014 double the grandeur! Symmetrical organic arches for halls & milestone birthdays.',tags:['Grand Luxury','Hall Events'],r:5.0,rv:28,bk:10,root:'decorations',pf:'Birthday/10000-20000',ps:'2F-1',ph:2,style:'Double Full Arch',colors:'Premium Multicolor',best:'Hall & Venue Parties',time:'4\u20136 Hours'},
+{c:'birthday',code:'ZR-BD22',pk:'Grand',pr:'₹XXXX',pn:910000,name:'Grand Half Arch Luxury',desc:'Sweeping luxury half-arch installation \u2014 premium organic clusters in dramatic style.',tags:['Ultra Premium','Statement'],r:4.9,rv:32,bk:12,root:'decorations',pf:'Birthday/10000-20000',ps:'HA-1',ph:4,style:'Grand Half Arch',colors:'Premium Organic',best:'Grand Celebrations',time:'4\u20135 Hours'},
+{c:'birthday',code:'ZR-BD23',pk:'Grand',pr:'₹XXXX',pn:910000,name:'Luxury Birthday Backdrop',desc:'Grand luxury birthday backdrop wall \u2014 large scale, premium organic balloons.',tags:['Luxury','Backdrop'],r:4.9,rv:36,bk:13,root:'decorations',pf:'Birthday/10000-20000',ps:'HA-2',ph:3,style:'Luxury Backdrop',colors:'Luxury Mix',best:'Luxury Events',time:'4\u20135 Hours'},
+/* ====== BABY SHOWER 1500-3000 (Real Photos) ====== */
+{c:'babyshower',code:'ZR-BS01',pk:'Essential',pr:'₹XXXX',pn:91500,name:'Gold Blue Baby Shower',desc:'Charming gold & blue baby shower \u2014 baby foil letters, balloon clusters & shimmer accents.',tags:['Budget Friendly','Classic'],r:4.7,rv:50,bk:21,root:'decorations',pf:'baby-shower/1500-3000',ps:'GB-1',ph:4,style:'Balloon Setup',colors:'Gold & Blue',best:'Baby Boy Shower',time:'1.5\u20132 Hours'},
+{c:'babyshower',code:'ZR-BS02',pk:'Essential',pr:'₹XXXX',pn:91500,offer:'Most Loved',name:'Gold Blue Half Arch Shower',desc:'Dreamy gold & blue half-arch baby shower. Beautiful foil letters, shimmer curtain & organic balloon arch.',tags:['Bestseller','Half Arch'],r:4.9,rv:132,bk:67,root:'decorations',pf:'baby-shower/1500-3000',ps:'GBHA-1',ph:3,style:'Half Arch',colors:'Gold & Blue',best:'Baby Boy Shower',time:'2\u20133 Hours'},
+{c:'babyshower',code:'ZR-BS03',pk:'Essential',pr:'₹XXXX',pn:54900,name:'Pink Half Arch Shower',desc:'Soft pink baby shower half-arch \u2014 feminine, dreamy & perfect for a baby girl.',tags:['Baby Girl','Pink'],r:4.8,rv:94,bk:43,root:'decorations',pf:'baby-shower/1500-3000',ps:'HA-1',ph:3,style:'Half Arch',colors:'Pink Pastel',best:'Baby Girl Shower',time:'2\u20133 Hours'},
+{c:'babyshower',code:'ZR-BS04',pk:'Essential',pr:'₹XXXX',pn:20,name:'Minimal Shower Decor',desc:'Simple, clean baby shower decoration for intimate home celebrations.',tags:['Minimal','Intimate'],r:4.5,rv:26,bk:9,root:'decorations',pf:'baby-shower/1500-3000',ps:'HA-2',ph:1,style:'Minimal Setup',colors:'Pastel',best:'Intimate Shower',time:'1 Hour'},
+{c:'babyshower',code:'ZR-BS05',pk:'Essential',pr:'₹XXXX',pn:54900,name:'Classic Baby Shower',desc:'Classic baby shower balloon backdrop. Colorful foil letters & balloon clusters.',tags:['Classic','Popular'],r:4.7,rv:66,bk:28,root:'decorations',pf:'baby-shower/1500-3000',ps:'HA-3',ph:3,style:'Balloon Backdrop',colors:'Pastel Mix',best:'Home & Hall',time:'1.5\u20132.5 Hours'},
+{c:'babyshower',code:'ZR-BS06',pk:'Essential',pr:'₹XXXX',pn:20,name:'Simple Shower Setup',desc:'Affordable simple baby shower balloon setup \u2014 warm & welcoming.',tags:['Budget','Simple'],r:4.4,rv:16,bk:6,root:'decorations',pf:'baby-shower/1500-3000',ps:'s-1',ph:1,style:'Simple Setup',colors:'Blue & White',best:'Small Gatherings',time:'1 Hour'},
+/* ====== BABY SHOWER 7000-15000 (Real Photos) ====== */
+{c:'babyshower',code:'ZR-BS07',pk:'Grand',pr:'₹XXXX',pn:97000,name:'Grand Gender Neutral Arch',desc:'Large-scale grand baby shower arch \u2014 gender neutral gold & blue organic balloons.',tags:['Grand Setup','Gender Neutral'],r:4.9,rv:56,bk:23,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBA-1',ph:4,style:'Grand Full Arch',colors:'Gold & Blue Premium',best:'Grand Baby Shower',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS08',pk:'Grand',pr:'₹XXXX',pn:97000,name:'Gender Neutral Luxury Arch',desc:'Premium gender-neutral baby shower arch with elaborate organic balloon arrangements.',tags:['Luxury','Gender Neutral'],r:4.9,rv:44,bk:17,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBA-2',ph:4,style:'Grand Arch',colors:'Neutral Premium',best:'Gender Neutral Shower',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS09',pk:'Grand',pr:'₹XXXX',pn:97000,offer:'Most Loved',name:'Fairy Lights Baby Shower Arch',desc:'Full balloon arch with warm fairy lights, glitter "BabyShower" sign & BABY letter box props \u2014 magical!',tags:['Fairy Lights','Most Popular'],r:4.9,rv:110,bk:55,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-1',ph:5,style:'Full Arch + Lights',colors:'Hot Pink, Blue & Silver',best:'Grand Shower',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS10',pk:'Grand',pr:'₹XXXX',pn:58200,name:'Baby Shower Ring I',desc:'Full ring arch \u2014 hot pink, baby blue & silver chrome organic balloons.',tags:['Ring Arch','Most Booked'],r:4.9,rv:96,bk:47,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-2',ph:3,style:'Full Ring Arch',colors:'Hot Pink, Blue & Silver',best:'Grand Shower',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS11',pk:'Grand',pr:'₹XXXX',pn:58200,name:'Baby Shower Ring II',desc:'Second premium ring variant with different color mix. Dreamy pastels & chrome.',tags:['Ring Arch','Variant 2'],r:4.8,rv:62,bk:27,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-3',ph:3,style:'Full Ring Arch',colors:'Pastel + Chrome Mix',best:'Grand Shower',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS12',pk:'Grand',pr:'₹XXXX',pn:58200,name:'Baby Shower Ring III',desc:'Third ring arch variant \u2014 premium organic balloons in a slightly different palette.',tags:['Ring Arch','Variant 3'],r:4.8,rv:54,bk:23,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-4',ph:3,style:'Full Ring Arch',colors:'Rich Pastel + Chrome',best:'Grand Shower',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS13',pk:'Grand',pr:'₹XXXX',pn:58200,name:'Baby Shower Ring IV',desc:'Most popular ring configuration. Premium organic balloons in pastel & chrome.',tags:['Most Booked','Ring Arch'],r:4.9,rv:86,bk:41,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-5',ph:3,style:'Full Ring Arch',colors:'Premium Pastel + Chrome',best:'Grand Shower',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS14',pk:'Grand',pr:'₹XXXX',pn:58200,name:'Baby Shower Ring V',desc:'Compact ring ideal for smaller spaces. Premium quality, same stunning visual impact.',tags:['Ring Arch','Compact'],r:4.8,rv:46,bk:19,root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-6',ph:3,style:'Full Ring (Compact)',colors:'Premium Pastel',best:'Home Grand Setup',time:'3\u20134 Hours'},
+{c:'babyshower',code:'ZR-BS15',pk:'Luxury',pr:'₹XXXX',pn:910000,offer:'Grand',name:'Grand Gender Reveal',desc:'"Boy or Girl?" \u2014 Stunning split backdrop with pink & blue organic arches & "Oh Baby" custom cylinder.',tags:['Gender Reveal','Grand'],r:5.0,rv:44,bk:15,root:'decorations',pf:'baby-shower/7000-15000',ps:'HA-1',ph:3,style:'Split Arch Backdrop',colors:'Blue + Pink',best:'Gender Reveal Party',time:'4\u20135 Hours'},
+/* ====== WELCOME BABY 1500-3000 (Real Photos) ====== */
+{c:'welcomebaby',code:'ZR-WB01',pk:'Essential',pr:'₹XXXX',pn:27500,name:'Welcome Baby Boy Blue',desc:'Blue & white balloon welcome for baby boys. "WELCOME BABY" foil, star balloons & ceiling floats.',tags:['Baby Boy','Blue'],r:4.7,rv:64,bk:27,root:'decorations',pf:'welcome-baby/1500-3000',ps:'GB-1',ph:2,style:'Balloon Backdrop',colors:'Blue & White',best:'Baby Boy Welcome',time:'1.5\u20132 Hours'},
+{c:'welcomebaby',code:'ZR-WB02',pk:'Essential',pr:'₹XXXX',pn:27500,name:'Welcome Baby Girl Pink',desc:'Pink & gold "WELCOME BABY GIRL" balloon decoration. Foil letters, star & heart accents.',tags:['Baby Girl','Pink Gold'],r:4.8,rv:84,bk:37,root:'decorations',pf:'welcome-baby/1500-3000',ps:'GB-2',ph:2,style:'Balloon Wall',colors:'Pink & Gold',best:'Baby Girl Welcome',time:'1.5\u20132 Hours'},
+{c:'welcomebaby',code:'ZR-WB03',pk:'Essential',pr:'₹XXXX',pn:27500,name:'Welcome Baby Neutral',desc:'Gender-neutral welcome decoration. Gold foil "WELCOME BABY" with pastel balloon cluster.',tags:['Gender Neutral','Simple'],r:4.6,rv:36,bk:13,root:'decorations',pf:'welcome-baby/1500-3000',ps:'GB-3',ph:2,style:'Neutral Setup',colors:'Pastel Mix',best:'Neutral Welcome',time:'1.5 Hours'},
+{c:'welcomebaby',code:'ZR-WB04',pk:'Essential',pr:'₹XXXX',pn:54900,name:'Welcome Baby Blue Half Arch',desc:'"BABY BOY" silver foils, blue organic half-arch, bunting & fairy lights \u2014 charming!',tags:['Baby Boy','Half Arch'],r:4.9,rv:146,bk:77,root:'decorations',pf:'welcome-baby/1500-3000',ps:'HA-1',ph:3,style:'Half Arch',colors:'Blue & Silver',best:'Baby Boy Welcome',time:'2\u20133 Hours'},
+{c:'welcomebaby',code:'ZR-WB05',pk:'Essential',pr:'₹XXXX',pn:91500,offer:'#1 Choice',name:'Welcome Baby Pink Half Arch',desc:'Pink half-arch with "WELCOME BABY GIRL" foils, butterfly balloons & warm fairy lights.',tags:['Baby Girl','Best Seller'],r:4.9,rv:160,bk:83,root:'decorations',pf:'welcome-baby/1500-3000',ps:'HA-2',ph:4,style:'Half Arch',colors:'Pink & White',best:'Baby Girl Welcome',time:'2\u20133 Hours'},
+{c:'welcomebaby',code:'ZR-WB06',pk:'Essential',pr:'₹XXXX',pn:91500,name:'Welcome Baby Classic',desc:'Classic welcome baby decoration with gold & pastel balloon wall. Warm & inviting for homecoming.',tags:['Classic','Warm'],r:4.7,rv:56,bk:23,root:'decorations',pf:'welcome-baby/1500-3000',ps:'HA-3',ph:4,style:'Classic Backdrop',colors:'Gold & Pastel',best:'All Gender Welcome',time:'1.5\u20132 Hours'},
+{c:'welcomebaby',code:'ZR-WB07',pk:'Essential',pr:'₹XXXX',pn:91500,name:'Welcome Baby Premium Frame',desc:'Elaborate balloon photo frame for baby homecoming. Rich colors & premium foil accents.',tags:['Photo Frame','Premium Look'],r:4.8,rv:70,bk:29,root:'decorations',pf:'welcome-baby/1500-3000',ps:'P-1',ph:3,style:'Balloon Frame',colors:'Premium Mix',best:'Homecoming',time:'2\u20132.5 Hours'},
+{c:'welcomebaby',code:'ZR-WB08',pk:'Essential',pr:'₹XXXX',pn:20,name:'Welcome Baby Simple Blue',desc:'Simple blue balloon setup for baby boy welcome. Budget-friendly & cheerful.',tags:['Baby Boy','Simple'],r:4.5,rv:30,bk:11,root:'decorations',pf:'welcome-baby/1500-3000',ps:'S-1',ph:2,style:'Simple Setup',colors:'Blue & White',best:'Budget Boy Welcome',time:'1 Hour'},
+{c:'welcomebaby',code:'ZR-WB09',pk:'Essential',pr:'₹XXXX',pn:54900,name:'Welcome Baby Simple Pink',desc:'Simple pink balloon welcome for baby girl. Sweet & affordable homecoming decor.',tags:['Baby Girl','Simple'],r:4.5,rv:26,bk:10,root:'decorations',pf:'welcome-baby/1500-3000',ps:'S-2',ph:3,style:'Simple Setup',colors:'Pink Pastel',best:'Budget Girl Welcome',time:'1 Hour'},
+{c:'welcomebaby',code:'ZR-WB10',pk:'Essential',pr:'₹XXXX',pn:54900,name:'Welcome Baby Balloon Cluster',desc:'Balloon cluster decoration for baby welcome. Cheerful multicolor latex & foil mix.',tags:['Clusters','Cheerful'],r:4.6,rv:42,bk:16,root:'decorations',pf:'welcome-baby/1500-3000',ps:'S-4',ph:3,style:'Cluster Setup',colors:'Multicolor',best:'Home Welcome',time:'1\u20131.5 Hours'},
+{c:'welcomebaby',code:'ZR-WB11',pk:'Essential',pr:'₹XXXX',pn:27500,name:'Welcome Baby Shimmer Wall',desc:'Shimmer curtain backdrop with balloon clusters \u2014 sparkly & festive baby welcome.',tags:['Shimmer','Festive'],r:4.7,rv:46,bk:18,root:'decorations',pf:'welcome-baby/1500-3000',ps:'S-5',ph:2,style:'Shimmer Backdrop',colors:'Silver & Pastel',best:'Festive Welcome',time:'1.5 Hours'},
+{c:'welcomebaby',code:'ZR-WB12',pk:'Essential',pr:'₹XXXX',pn:54900,name:'Welcome Baby Mixed Decor',desc:'Mixed balloon & foil decoration for baby welcome. Versatile for boys, girls or gender reveal.',tags:['Versatile','Mixed'],r:4.7,rv:52,bk:20,root:'decorations',pf:'welcome-baby/1500-3000',ps:'S-6',ph:3,style:'Mixed Setup',colors:'Mixed Pastels',best:'Any Gender Welcome',time:'1.5\u20132 Hours'},
+/* ====== WELCOME BABY 7000-10000 (Real Photos) ====== */
+{c:'welcomebaby',code:'ZR-WB13',pk:'Luxury',pr:'₹XXXX',pn:97000,name:'Welcome Baby Grand Blue',desc:'Grand gold & blue welcome for baby boy. Large-scale balloon arch with premium foils & shimmer elements.',tags:['Baby Boy','Grand Arch'],r:4.9,rv:66,bk:27,root:'decorations',pf:'welcome-baby/7000-10000',ps:'GB-1',ph:4,style:'Grand Arch',colors:'Gold & Blue Premium',best:'Grand Boy Welcome',time:'3\u20134 Hours'},
+{c:'welcomebaby',code:'ZR-WB14',pk:'Luxury',pr:'₹XXXX',pn:58200,offer:'Luxury',name:'Welcome Baby Pink Ring Arch',desc:'Spectacular full pink ring arch \u2014 "WELCOME BABY" hot pink foils inside lush pink & white organic balloons. Breathtaking!',tags:['Ring Arch','Baby Girl'],r:5.0,rv:76,bk:35,root:'decorations',pf:'welcome-baby/7000-10000',ps:'R-1',ph:3,style:'Full Ring Arch',colors:'Pink & White + Gold',best:'Luxury Girl Welcome',time:'3\u20134 Hours'}
+];
+var PH=[
+{c:'anniversary',code:'ZR-AN01',ic:'i-heart',name:'Romantic Room Decoration',desc:'Rose petals, balloons, fairy lights & candles',pr:'₹XXXX'},
+{c:'anniversary',code:'ZR-AN02',ic:'i-moon',name:'Rose Petal & Candle Setup',desc:'Bed & floor covered in roses, candles & balloons',pr:'₹XXXX'},
+{c:'anniversary',code:'ZR-AN03',ic:'i-clock',name:'Hotel Room Surprise',desc:"We set up while you're at dinner — surprise!",pr:'₹XXXX'},
+{c:'anniversary',code:'ZR-AN04',ic:'i-spark',name:'Anniversary Party Setup',desc:'Backdrop, arch & centrepiece for guests',pr:'₹XXXX'},
+{c:'anniversary',code:'ZR-AN05',ic:'i-ring',name:'Proposal Decoration',desc:'Romantic ring proposal décor arrangement',pr:'₹XXXX'},
+{c:'ceremony',code:'ZR-CR01',ic:'i-spark',name:'Namkaran Naming Ceremony',desc:'Elegant backdrop & traditional floral arrangement',pr:'₹XXXX'},
+{c:'ceremony',code:'ZR-CR02',ic:'i-sun',name:'Annaprashan Decoration',desc:'First rice-feeding ceremony themed decor',pr:'₹XXXX'},
+{c:'ceremony',code:'ZR-CR03',ic:'i-layers',name:'Mundan Ceremony Decoration',desc:'Traditional flowers & ethnic backdrop',pr:'₹XXXX'},
+{c:'wedding',code:'ZR-WD01',ic:'i-sun',name:'Haldi Decoration',desc:'Marigold canopy, earthen pots & folk accents',pr:'₹XXXX'},
+{c:'wedding',code:'ZR-WD02',ic:'i-spark',name:'Mehendi Decoration',desc:'Floral drapes, arches & boho seating area',pr:'₹XXXX'},
+{c:'wedding',code:'ZR-WD03',ic:'i-crown',name:'Sangeet Stage Setup',desc:'Backlit stage, fairy lights & dance floor',pr:'₹XXXX'},
+{c:'wedding',code:'ZR-WD04',ic:'i-truck',name:'Bridal Car Decoration',desc:'Fresh flowers, ribbons & Just Married setup',pr:'₹XXXX'},
+{c:'wedding',code:'ZR-WD05',ic:'i-gem',name:'Reception Stage Decoration',desc:'Grand backdrop, floral wall & couple throne',pr:'₹XXXX'},
+{c:'festival',code:'ZR-FS01',ic:'i-sun',name:'Diwali Home Decoration',desc:'Diyas, lights, rangoli & floral arrangements',pr:'₹XXXX'},
+{c:'festival',code:'ZR-FS02',ic:'i-spark',name:'Christmas Decoration',desc:'Christmas tree, lights & themed home decor',pr:'₹XXXX'},
+{c:'festival',code:'ZR-FS03',ic:'i-bolt',name:'New Year Party Setup',desc:'Countdown balloons, streamers & photo booth',pr:'₹XXXX'},
+{c:'festival',code:'ZR-FS04',ic:'i-layers',name:'Navratri / Garba Decoration',desc:'Vibrant drapes, dandiya props & colorful lights',pr:'₹XXXX'},
+{c:'festival',code:'ZR-FS05',ic:'i-crown',name:'Ganesh Chaturthi Setup',desc:'Themed mandap, flowers & welcome decoration',pr:'₹XXXX'},
+{c:'surprise',code:'ZR-SP01',ic:'i-heart',name:'Surprise for Wife / GF',desc:'Midnight candle, rose & balloon arrangement',pr:'₹XXXX'},
+{c:'surprise',code:'ZR-SP02',ic:'i-moon',name:'Surprise for Husband / BF',desc:'Cool balloon & fairy light room setup',pr:'₹XXXX'},
+{c:'surprise',code:'ZR-SP03',ic:'i-spark',name:'Date Night Setup',desc:'Candles, rose petals, fairy lights & table styling',pr:'₹XXXX'},
+{c:'surprise',code:'ZR-SP04',ic:'i-crown',name:'Farewell / Graduation',desc:'Memories theme backdrop & table setup',pr:'₹XXXX'},
+{c:'delivery',code:'ZR-DL01',ic:'i-gift',name:'Balloon Bouquet Delivery',desc:'Personalized bubble or foil balloon sets',pr:'₹XXXX'},
+{c:'delivery',code:'ZR-DL02',ic:'i-layers',name:'Personalized Gift Hampers',desc:'Curated boxes with name & message',pr:'₹XXXX'},
+{c:'delivery',code:'ZR-DL03',ic:'i-heart',name:'Flower Bouquet Delivery',desc:'Fresh roses, lilies & exotic arrangements',pr:'₹XXXX'}
+];
+var CATS=[
+  {id:'all',l:'All'},
+  {id:'birthday',l:'Birthday'},
+  {id:'babyshower',l:'Baby Shower'},
+  {id:'welcomebaby',l:'Welcome Baby'},
+  {id:'anniversary',l:'Anniversary'},
+  {id:'ceremony',l:'Ceremony'},
+  {id:'wedding',l:'Wedding'},
+  {id:'festival',l:'Festival'},
+  {id:'surprise',l:'Surprise'},
+  {id:'delivery',l:'Delivery'}
+];
+var CL={birthday:'Birthday',babyshower:'Baby Shower',welcomebaby:'Welcome Baby',anniversary:'Anniversary',ceremony:'Ceremony',wedding:'Wedding',festival:'Festival',surprise:'Surprise',delivery:'Delivery'};
+var STRIP=[
+  {root:'decorations',pf:'Birthday/7000-10000',ps:'HF-1',cap:'Premium Half Frame',name:'Premium Birthday Half Frame',pr:'₹XXXX'},
+  {root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-1',cap:'Oh Baby Ring',name:'Fairy Lights Baby Shower Arch',pr:'₹XXXX'},
+  {root:'decorations',pf:'welcome-baby/1500-3000',ps:'HA-2',cap:'Welcome Baby Girl',name:'Welcome Baby Pink Half Arch',pr:'₹XXXX'},
+  {root:'decorations',pf:'Birthday/7000-10000',ps:'Ring-4',cap:'Gold Ring Arch',name:'Birthday Gold Ring Arch',pr:'₹XXXX'},
+  {root:'decorations',pf:'baby-shower/1500-3000',ps:'GBHA-1',cap:'Gold Blue Arch',name:'Gold Blue Half Arch Shower',pr:'₹XXXX'},
+  {root:'decorations',pf:'welcome-baby/7000-10000',ps:'R-1',cap:'Pink Ring Arch',name:'Welcome Baby Pink Ring Arch',pr:'₹XXXX'},
+  {root:'decorations',pf:'Birthday/10000-20000',ps:'HA-1',cap:'Grand Luxury',name:'Grand Half Arch Luxury',pr:'₹XXXX'},
+  {root:'decorations',pf:'baby-shower/7000-15000',ps:'GBR-2',cap:'Shower Ring I',name:'Baby Shower Ring I',pr:'₹XXXX'}
+];
+var enc=encodeURIComponent;
+function photoURL(it,n){var fn=n+'.jpeg',parts=[];it.root.split('/').forEach(function(s){parts.push(enc(s))});if(it.pf)it.pf.split('/').forEach(function(s){parts.push(enc(s))});if(it.ps)parts.push(enc(it.ps));parts.push(enc(fn));return 'assets/'+parts.join('/')}
+function wa(m){return 'https://wa.me/919214778844?text='+encodeURIComponent(m)}
+function waMsg(s,ph){return 'Hi Zora Events!\nCode: *'+s.code+'*\nDecoration: *'+s.name+'*\nPackage: '+s.pk+' — '+s.pr+(ph?'\nPhoto: #'+ph+' of '+s.ph:'')+'\nRef: '+s.pf+'/'+s.ps+'\nLocation: Kanpur\nPlease confirm availability.'}
+var DWA=wa('Hi Zora Events! I want to know more about your decoration services in Kanpur.');
+var SMap={};S.forEach(function(s){SMap[s.name]=s});
+function inr(n){return '₹'+n.toLocaleString('en-IN')}
+function escAttr(s){return s.replace(/'/g,"\\'")}
+function iconSVG(id,cls){return '<svg class="'+(cls||'ic-s')+'" style="width:16px;height:16px"><use href="#'+id+'"/></svg>'}
+
+var activeCat='all',showAll=false,LIMIT=12,searchQuery='';
+
+try{
+  document.getElementById('filterBar').innerHTML=CATS.map(function(c){
+    return '<button class="ftab'+(c.id==='all'?' on':'')+'" data-c="'+c.id+'" onclick="switchCat(\''+c.id+'\')">'+c.l+'</button>';
+  }).join('');
+  document.getElementById('stripTrack').innerHTML=(function(){
+    var h=STRIP.map(function(o){
+      var rc=SMap[o.name]?SMap[o.name].code:'';
+      return '<figure class="reel-item" onclick="openPDPByName(\''+escAttr(o.name)+'\')">'+(rc?'<span class="pcode pcode-abs">'+rc+'</span>':'')+'<div class="reel-ph"><img src="'+photoURL(o,1)+'" alt="'+o.cap+' ('+rc+')" loading="lazy" draggable="false" onerror="this.closest(\'.reel-item\').style.display=\'none\'"></div><figcaption class="reel-cap"><span>'+o.cap+'</span><b>'+o.pr+'</b></figcaption></figure>';
+    }).join('');
+    return h+h;
+  })();
+  document.getElementById('bestGrid').innerHTML=S.slice().sort(function(a,b){return b.bk-a.bk}).slice(0,4).map(function(s,i){
+    return '<div class="best-card" onclick="openPDPByName(\''+escAttr(s.name)+'\')"><div class="best-img"><div class="best-rank">0'+(i+1)+' · '+s.code+'</div><img src="'+photoURL(s,1)+'" alt="'+s.name+' ('+s.code+')" loading="lazy" onerror="this.closest(\'.best-card\').style.display=\'none\'"></div><div class="best-name">'+s.name+'</div><div class="best-bk">'+s.bk+' bookings this month</div><div class="best-meta"><span class="rate"><svg class="ic"><use href="#i-star"/></svg>'+s.r.toFixed(1)+'</span><span class="pr">'+s.pr+'</span></div></div>';
+  }).join('');
+}catch(e){console.error('shell',e)}
+
+/* Quiz */
+var QZ=[
+  {q:'What are we celebrating?',opt:[
+    {ic:'i-spark',t:'Birthday',s:'Kids, teens or milestone',v:'birthday'},
+    {ic:'i-heart',t:'Baby Shower',s:'Godh bharai / reveal',v:'babyshower'},
+    {ic:'i-gift',t:'Welcome Baby',s:'Homecoming setup',v:'welcomebaby'},
+    {ic:'i-ring',t:'Wedding / Haldi',s:'Haldi, mehendi, sangeet',v:'wedding'},
+    {ic:'i-moon',t:'Anniversary',s:'Room surprise or party',v:'anniversary'},
+    {ic:'i-layers',t:'Something Else',s:'Festival, farewell, more',v:'all'}
+  ]},
+  {q:'Comfort budget range?',opt:[
+    {ic:'i-layers',t:'₹2,000 – 3,000',s:'Clean & intimate',lo:2000,hi:3000},
+    {ic:'i-spark',t:'₹3,000 – 7,000',s:'Signature zone',lo:3000,hi:7000},
+    {ic:'i-crown',t:'₹7,000 – 15,000',s:'Statement setups',lo:7000,hi:15000},
+    {ic:'i-gem',t:'₹15,000+',s:'Grand couture',lo:15000,hi:999999}
+  ]},
+  {q:'Preferred room atmosphere?',opt:[
+    {ic:'i-moon',t:'Soft Pastels',s:'Pink, blue, white calm',kw:['pink','blue','pastel','simple','gentle']},
+    {ic:'i-bolt',t:'Bold & Neon',s:'Evening party energy',kw:['neon','jungle','spider','bold','night']},
+    {ic:'i-gem',t:'Elegant & Gold',s:'Chrome, rings, refined',kw:['gold','chrome','ring','luxury','premium']},
+    {ic:'i-spark',t:'Surprise Me',s:'Stylist recommendation',kw:[]}
+  ]}
+];
+var qs=0,qa={};
+function drawQuiz(){
+  var el=document.getElementById('matchCard');
+  if(qs<3){
+    var d=QZ[qs];
+    el.innerHTML='<div class="mc-top"><span class="mc-title">Zora Match</span><span class="mc-step">Step '+(qs+1)+' / 3</span></div>'
+      +'<div class="mc-prog"><i style="width:'+((qs+1)/3*100)+'%"></i></div>'
+      +'<div class="mc-q">'+d.q+'</div>'
+      +'<div class="mc-opts">'+d.opt.map(function(o,i){
+        return '<button class="mopt" onclick="pickQ('+i+')"><span class="em">'+iconSVG(o.ic)+'</span><span><b>'+o.t+'</b><small>'+o.s+'</small></span></button>';
+      }).join('')+'</div>'
+      +'<div class="mc-foot"><button class="mc-back" '+(qs===0?'disabled':'')+' onclick="qs--;drawQuiz()">← Back</button><span>15 sec · No form required</span></div>';
+  }else{
+    var m=matchQuiz();
+    var msg='Hi Zora Events!\nCode: *'+m.code+'*\nZora Match picked this for me: *'+m.name+'*\nPackage: '+m.pk+' — '+m.pr+'\nRef: '+m.pf+'/'+m.ps+'\nLocation: Kanpur — let\'s book it!';
+    el.innerHTML='<div class="mres">'
+      +'<span class="mres-tag">Your Curated Match</span>'
+      +'<div class="mres-vis"><span class="pcode">'+m.code+'</span><img class="mres-img" src="'+photoURL(m,1)+'" alt="'+m.name+' ('+m.code+')" onerror="this.style.display=\'none\'"></div>'
+      +'<div class="mres-name">'+m.name+'</div>'
+      +'<div class="mres-meta">Code: <b>'+m.code+'</b> · ★ '+m.r.toFixed(1)+' ('+m.rv+') · <b>'+m.pr+'</b> · '+CL[m.c]+'</div>'
+      +'<div class="mres-btns">'
+        +'<a class="btn btn-gold" style="padding:14px" href="'+wa(msg)+'" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Book Setup</a>'
+        +'<button class="btn btn-glass" style="padding:14px" onclick="openPDPByName(\''+escAttr(m.name)+'\')">Full Details</button>'
+      +'</div>'
+      +'<button class="mres-again" onclick="qs=0;qa={};drawQuiz()">Start Over</button>'
+    +'</div>';
+  }
+}
+function pickQ(i){var o=QZ[qs].opt[i];if(qs===0)qa.cat=o.v;if(qs===1){qa.lo=o.lo;qa.hi=o.hi}if(qs===2)qa.kw=o.kw;qs++;drawQuiz()}
+function matchQuiz(){
+  var best=[],bs=-1;
+  S.forEach(function(s){
+    var sc=0;
+    if(qa.cat!=='all'&&s.c===qa.cat)sc+=5;
+    if(s.pn>=qa.lo&&s.pn<=qa.hi)sc+=3;
+    var hay=(s.name+' '+s.desc+' '+s.tags.join(' ')+' '+s.colors).toLowerCase();
+    (qa.kw||[]).forEach(function(k){if(hay.indexOf(k)>-1)sc+=2});
+    sc+=s.rv/1000;
+    if(sc>bs){bs=sc;best=[s]}else if(Math.abs(sc-bs)<.01)best.push(s);
+  });
+  return best[Math.floor(Math.random()*best.length)]||S[0];
+}
+try{drawQuiz()}catch(e){console.error('quiz',e)}
+
+/* Catalog with restored 3D swinging price hang tags (.htag) */
+function onSearchInput(v){searchQuery=(v||'').trim().toLowerCase();showAll=!!searchQuery;renderGrid()}
+function switchCat(id){
+  activeCat=id;showAll=false;searchQuery='';
+  var cs=document.getElementById('codeSearch');if(cs)cs.value='';
+  document.querySelectorAll('.ftab').forEach(function(t){t.classList.toggle('on',t.dataset.c===id)});
+  renderGrid();
+  document.getElementById('catalog').scrollIntoView({behavior:'smooth'});
+}
+function showAllCards(){showAll=true;renderGrid()}
+function mkCard(s){
+  var d=document.createElement('div');
+  d.className='card rv';d.dataset.name=s.name;
+  var alt=s.ph>=2?'<img class="card-img alt" src="'+photoURL(s,2)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'';
+  d.innerHTML='<div class="htag"><div class="string"></div><div class="tagbody">'+s.pr+'</div></div>'
+    +'<div class="card-vis">'
+    +'<img class="card-img main'+(s.ph===1?' solo':'')+'" src="'+photoURL(s,1)+'" alt="'+s.name+'" loading="lazy" onerror="this.closest(\'.card\').style.display=\'none\'">'
+    +alt
+    +'<div class="card-cta-photos"><svg class="ic-s"><use href="#i-cam"/></svg>'+s.ph+'</div>'
+    +'<div class="card-bl">'+(s.offer?'<div class="card-offer">'+s.offer+'</div>':'')+'<span class="pcode">'+s.code+'</span></div>'
+    +'<a class="card-wa-fab" href="'+wa(waMsg(s,1))+'" target="_blank" rel="noopener" aria-label="Book '+s.code+' on WhatsApp" onclick="event.stopPropagation()"><svg class="ic"><use href="#i-wa"/></svg></a>'
+    +'</div>'
+    +'<div class="card-body">'
+    +'<span class="card-pk">'+s.pk+' · '+CL[s.c]+'</span>'
+    +'<h3 class="card-name">'+s.name+'</h3>'
+    +'<div class="card-tags">'+s.tags[0]+' · '+s.tags[1]+'</div>'
+    +'<div class="card-foot"><span class="card-rate"><svg class="ic"><use href="#i-star"/></svg>'+s.r.toFixed(1)+' <small>('+s.rv+')</small></span><span class="card-go">View →</span></div>'
+    +'</div>';
+  return d;
+}
+function mkPH(p){
+  var d=document.createElement('div');
+  d.className='ph-card rv';
+  var msg='Hi Zora Events!\nCode: *'+p.code+'*\nDecoration: *'+p.name+'* (from '+p.pr+')\nCategory: '+CL[p.c]+'\nLocation: Kanpur. Please share details.';
+  d.innerHTML='<div><div class="ph-top"><div class="ph-ic">'+iconSVG(p.ic)+'</div><span class="pcode">'+p.code+'</span></div>'
+    +'<div class="ph-cat">'+CL[p.c]+'</div>'
+    +'<h3>'+p.name+'</h3>'
+    +'<p>'+p.desc+'</p></div>'
+    +'<div class="ph-foot"><span class="ph-pr">From '+p.pr+'</span><a class="ph-cta" href="'+wa(msg)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Enquire →</a></div>';
+  return d;
+}
+function renderGrid(){
+  var g=document.getElementById('grid');g.innerHTML='';
+  var items=searchQuery?S.concat(PH).filter(function(it){var hay=(it.code+' '+it.code.replace('ZR-','')+' '+it.name+' '+CL[it.c]+' '+(it.tags?it.tags.join(' '):'')+' '+(it.ps||'')).toLowerCase();return hay.indexOf(searchQuery)>-1}):(activeCat==='all'?S.concat(PH):S.filter(function(s){return s.c===activeCat}).concat(PH.filter(function(p){return p.c===activeCat})));
+  var lim=showAll?items.length:LIMIT;
+  if(!items.length){g.innerHTML='<div class="cat-empty">No decoration found for "'+searchQuery.replace(/[<>&]/g,'')+'". Try a code like ZR-BD01.</div>'}
+  else items.slice(0,lim).forEach(function(it){g.appendChild(it.pn!==undefined?mkCard(it):mkPH(it))});
+  var rem=items.length-lim,mw=document.getElementById('moreWrap');
+  if(rem>0){mw.style.display='block';document.getElementById('moreBtn').textContent='Show '+rem+' More Designs'}else mw.style.display='none';
+  document.getElementById('catCount').textContent=items.length+' designs';
+  obsAll();
+  bindAllTilts();
+}
+
+/* Before / After slider, Areas, Reviews */
+try{
+  (function(){
+    var sl=document.getElementById('baSlider'),drag=false;
+    function set(x){var r=sl.getBoundingClientRect(),p=((x-r.left)/r.width)*100;p=Math.max(4,Math.min(96,p));sl.style.setProperty('--pos',p+'%')}
+    sl.addEventListener('pointerdown',function(e){drag=true;sl.classList.add('touched');set(e.clientX);try{sl.setPointerCapture(e.pointerId)}catch(err){}});
+    sl.addEventListener('pointermove',function(e){if(drag)set(e.clientX)});
+    addEventListener('pointerup',function(){drag=false});
+    var t=50,dir=1;
+    setInterval(function(){if(!drag&&!sl.classList.contains('touched')){t+=dir*.28;if(t>62||t<40)dir*=-1;sl.style.setProperty('--pos',t+'%')}},45);
+  })();
+  var AREAS=['Swaroop Nagar','Civil Lines','Kakadeo','Kidwai Nagar','Kalyanpur','Govind Nagar','Shyam Nagar','Panki','Barra','Cantt','Rawatpur','Vikas Nagar','Chakeri','Juhi','Yashoda Nagar','Geeta Nagar'];
+  document.getElementById('areaChips').innerHTML=AREAS.map(function(a){return '<span class="achip">'+a+'</span>'}).join('')+'<span class="achip all">+ All Kanpur</span>';
+  var TESTI=[
+    {n:'Priya Sharma',i:'PS',a:'Swaroop Nagar',t:'Bilkul waisa hi laga jaisa photo mein tha! Meri beti ka 5th birthday unforgettable ho gaya. Team time pe aayi aur sab kuch perfect tha.'},
+    {n:'Rohit Agarwal',i:'RA',a:'Kalyanpur',t:'Booked the metallic arch for my wife\'s birthday at 1 AM — they replied instantly! Same-day setup, no hidden fees. Highly recommended.'},
+    {n:'Anjali Mishra',i:'AM',a:'Civil Lines',t:'Baby shower setup was beyond expectations. Pink & blue half arch with fairy lights — every guest asked for the decorator\'s number.'},
+    {n:'Vikram Singh',i:'VS',a:'Kidwai Nagar',t:'Anniversary room surprise ke liye booked kiya. My wife cried when she saw the setup. Candles, rose petals, balloons — pura magical.'},
+    {n:'Neha Gupta',i:'NG',a:'Kakadeo',t:'Pehle Pinterest wale decorators se dhokha kha chuki thi. Zora ka photo-match promise sach hai. Ab har event inka hi book karte hain.'}
+  ];
+  document.getElementById('testiTrack').innerHTML=TESTI.map(function(t){
+    return '<div class="testi-card"><div class="testi-qmark">&ldquo;</div><div class="testi-stars">'+Array(6).join('<svg class="ic"><use href="#i-star"/></svg>')+'</div><p class="testi-text">'+t.t+'</p><div class="testi-user"><div class="testi-av">'+t.i+'</div><div class="testi-info"><b>'+t.n+'</b><small>'+t.a+', Kanpur</small></div><span class="testi-verified">Verified</span></div></div>';
+  }).join('');
+}catch(e){console.error('sections',e)}
+
+function scrollTesti(dir){
+  var tr=document.getElementById('testiTrack');
+  if(tr)tr.scrollBy({left:dir*424,behavior:'smooth'});
+}
+
+/* Estimator + FAQ */
+function calcEst(){
+  var b=+document.getElementById('fEv').value,v=+document.getElementById('fVn').value,ad=0,al=[];
+  document.querySelectorAll('.addon').forEach(function(a){if(a.checked){ad+=+a.dataset.p;al.push(a.dataset.l)}});
+  var t=b+v+ad;
+  document.getElementById('ePrice').textContent=inr(t);
+  document.getElementById('eBase').textContent=inr(b);
+  document.getElementById('eVn').textContent=v?'+'+inr(v):'Free';
+  document.getElementById('eAd').textContent=ad?'+'+inr(ad):'None';
+  var fe=document.getElementById('fEv'),fv=document.getElementById('fVn');
+  document.getElementById('eWA').href=wa('Hi Zora Events!\nQuote request:\n- '+fe.options[fe.selectedIndex].text+'\n- '+fv.options[fv.selectedIndex].text+'\n- Add-ons: '+(al.join(', ')||'None')+'\nEstimate: '+inr(t)+'\nLocation: Kanpur');
+}
+function tFaq(btn){
+  var it=btn.parentElement,was=it.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(e){e.classList.remove('open')});
+  if(!was)it.classList.add('open');
+}
+
+/* PDP Modal */
+var pdpCur=null,curIdx=1;
+function getInc(pn){
+  var a=['Professional on-site setup','All materials included','Free Kanpur delivery','Photography-ready finish','30-min post support'];
+  if(pn>=2500)a.push('Themed foil letters & props');
+  if(pn>=3000)a.push('Shimmer backdrop / arch frame');
+  if(pn>=5000)a.push('Fairy lights or LED accents');
+  if(pn>=7000)a.push('Chrome & organic balloon mix','Multiple photo angles');
+  if(pn>=15000)a.push('Fresh floral accents','Grand-scale install','Dedicated coordinator');
+  return a;
+}
+function getSpecs(s){
+  return[['Design Code',s.code],['Folder Ref',s.pf+'/'+s.ps],['Style',s.style],['Colours',s.colors],['Best for',s.best],['Setup time',s.time],['Album',s.ph+' photos'],['Delivery','All Kanpur, free'],['Customisation','Colours & names on request'],['Availability','24×7 — same-day by 4 PM']];
+}
+function openPDP(s){
+  pdpCur=s;curIdx=1;
+  var tot=Math.max(1,s.ph),th=document.getElementById('pgThumbs');th.innerHTML='';
+  for(var i=1;i<=tot;i++){
+    (function(i){
+      var t=document.createElement('img');
+      t.src=photoURL(s,i);t.alt=s.name+' photo '+i;t.className=i===1?'on':'';
+      t.onclick=function(){setPh(i)};
+      t.onerror=function(){t.style.display='none'};
+      th.appendChild(t);
+    })(i);
+  }
+  var m=document.getElementById('pgMain');
+  m.style.opacity=0;
+  setTimeout(function(){m.src=photoURL(s,1);m.alt=s.name;m.style.opacity=1},100);
+  document.getElementById('pTag').textContent=s.code+' · '+s.pk+' · '+CL[s.c];
+  document.getElementById('pgCode').textContent=s.code+' · Photo 1 / '+tot;
+  document.getElementById('pName').textContent=s.name;
+  document.getElementById('pRat').textContent=s.r.toFixed(1);
+  document.getElementById('pRatT').textContent='('+s.rv+' reviews) · '+s.bk+' booked this month';
+  document.getElementById('pPrice').textContent=s.pr;
+  var hasRealPrice=s.pr.indexOf('X')===-1;
+  var mrpEl=document.getElementById('pMrp'),saveEl=document.getElementById('pSave');
+  if(hasRealPrice){
+    var mrp=Math.round(s.pn*1.15);
+    mrpEl.textContent=inr(mrp);mrpEl.style.display='';
+    saveEl.textContent='Save '+Math.round((mrp-s.pn)/mrp*100)+'%';saveEl.style.display='';
+  }else{
+    mrpEl.style.display='none';saveEl.style.display='none';
+  }
+  var msg=wa(waMsg(s,1));
+  document.getElementById('pWa').href=msg;
+  document.getElementById('pdpBarWa').href=msg;
+  document.getElementById('pInc').innerHTML=getInc(s.pn).map(function(x){return '<li>'+x+'</li>'}).join('');
+  document.getElementById('pDesc').textContent=s.desc+' Styled on-site by our own Kanpur crew with freshly inflated premium balloons — photography-ready the moment we finish.';
+  document.getElementById('pSpecs').innerHTML=getSpecs(s).map(function(r){return '<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'}).join('');
+  document.body.style.overflow='hidden';
+  var p=document.getElementById('pdp');p.classList.add('open');p.scrollTop=0;
+}
+function setPh(i){
+  curIdx=i;
+  var m=document.getElementById('pgMain');
+  m.style.opacity=0;
+  setTimeout(function(){m.src=photoURL(pdpCur,i);m.style.opacity=1},140);
+  document.querySelectorAll('#pgThumbs img').forEach(function(t,x){t.classList.toggle('on',x===i-1)});
+  if(pdpCur){document.getElementById('pgCode').textContent=pdpCur.code+' · Photo '+i+' / '+Math.max(1,pdpCur.ph);var m2=wa(waMsg(pdpCur,i));document.getElementById('pWa').href=m2;document.getElementById('pdpBarWa').href=m2;}
+}
+function closePDP(){document.getElementById('pdp').classList.remove('open');document.body.style.overflow=''}
+function openPDPByName(n){var s=SMap[n];if(s)openPDP(s)}
+document.getElementById('grid').addEventListener('click',function(e){if(e.target.closest('a'))return;var c=e.target.closest('.card');if(c&&c.dataset.name)openPDPByName(c.dataset.name)});
+document.addEventListener('keydown',function(e){
+  if(!document.getElementById('pdp').classList.contains('open'))return;
+  if(e.key==='Escape')closePDP();
+  if(e.key==='ArrowRight'&&pdpCur)setPh(curIdx%Math.max(1,pdpCur.ph)+1);
+  if(e.key==='ArrowLeft'&&pdpCur)setPh((curIdx-2+Math.max(1,pdpCur.ph))%Math.max(1,pdpCur.ph)+1);
+});
+
+/* Observers & Init */
+function obsAll(){
+  var o=new IntersectionObserver(function(es){
+    es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');o.unobserve(en.target)}});
+  },{threshold:.06});
+  document.querySelectorAll('.rv:not(.in)').forEach(function(el){o.observe(el)});
+}
+document.querySelectorAll('[data-wa]').forEach(function(a){a.href=DWA});
+document.addEventListener('contextmenu',function(e){e.preventDefault()});
+document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG')e.preventDefault()});
+try{renderGrid();calcEst();bindAllTilts()}catch(e){console.error('init',e)}
+setTimeout(obsAll,60);
+</script>
+</body>
+</html>
