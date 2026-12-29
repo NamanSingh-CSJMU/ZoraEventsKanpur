@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
 Sitemap: https://namansingh-csjmu.github.io/ZoraEventsKanpur/sitemap.xml

@@ -1,9 +1,775 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/black-gold-birthday-arch-decoration-1.webp</image:loc>
+      <image:title>Black and Gold Birthday Balloon Arch Decoration</image:title>
+      <image:caption>Black and Gold Birthday Balloon Arch Decoration in Kanpur by Zora Events - Design ZR-BD01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/black-gold-birthday-arch-decoration-2.webp</image:loc>
+      <image:title>Black and Gold Birthday Balloon Arch Decoration - View 2</image:title>
+      <image:caption>Black and Gold Birthday Balloon Arch Decoration in Kanpur by Zora Events - Design ZR-BD01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/black-gold-birthday-arch-decoration-3.webp</image:loc>
+      <image:title>Black and Gold Birthday Balloon Arch Decoration - View 3</image:title>
+      <image:caption>Black and Gold Birthday Balloon Arch Decoration in Kanpur by Zora Events - Design ZR-BD01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/black-gold-birthday-arch-decoration-4.webp</image:loc>
+      <image:title>Black and Gold Birthday Balloon Arch Decoration - View 4</image:title>
+      <image:caption>Black and Gold Birthday Balloon Arch Decoration in Kanpur by Zora Events - Design ZR-BD01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/football-birthday-balloon-decoration-1.webp</image:loc>
+      <image:title>Football Theme Birthday Balloon Decoration</image:title>
+      <image:caption>Football Theme Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/football-birthday-balloon-decoration-2.webp</image:loc>
+      <image:title>Football Theme Birthday Balloon Decoration - View 2</image:title>
+      <image:caption>Football Theme Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/football-birthday-balloon-decoration-3.webp</image:loc>
+      <image:title>Football Theme Birthday Balloon Decoration - View 3</image:title>
+      <image:caption>Football Theme Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/butterfly-birthday-backdrop-decoration-1.webp</image:loc>
+      <image:title>Butterfly Neon Birthday Backdrop Decoration</image:title>
+      <image:caption>Butterfly Neon Birthday Backdrop Decoration in Kanpur by Zora Events - Design ZR-BD03</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/unicorn-birthday-balloon-decoration-1.webp</image:loc>
+      <image:title>Pastel Unicorn Birthday Balloon Decoration</image:title>
+      <image:caption>Pastel Unicorn Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD04</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/unicorn-birthday-balloon-decoration-2.webp</image:loc>
+      <image:title>Pastel Unicorn Birthday Balloon Decoration - View 2</image:title>
+      <image:caption>Pastel Unicorn Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD04</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/spiderman-birthday-arch-decoration-1.webp</image:loc>
+      <image:title>Spider-Man Birthday Balloon Arch Decoration</image:title>
+      <image:caption>Spider-Man Birthday Balloon Arch Decoration in Kanpur by Zora Events - Design ZR-BD05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/spiderman-birthday-arch-decoration-2.webp</image:loc>
+      <image:title>Spider-Man Birthday Balloon Arch Decoration - View 2</image:title>
+      <image:caption>Spider-Man Birthday Balloon Arch Decoration in Kanpur by Zora Events - Design ZR-BD05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-gold-1st-birthday-decoration-1.webp</image:loc>
+      <image:title>Pink Gold 1st Birthday Balloon Decoration</image:title>
+      <image:caption>Pink Gold 1st Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-gold-1st-birthday-decoration-2.webp</image:loc>
+      <image:title>Pink Gold 1st Birthday Balloon Decoration - View 2</image:title>
+      <image:caption>Pink Gold 1st Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-gold-1st-birthday-decoration-3.webp</image:loc>
+      <image:title>Pink Gold 1st Birthday Balloon Decoration - View 3</image:title>
+      <image:caption>Pink Gold 1st Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-gold-birthday-decoration-1.webp</image:loc>
+      <image:title>Pink Gold Birthday Balloon Decoration</image:title>
+      <image:caption>Pink Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-gold-birthday-decoration-2.webp</image:loc>
+      <image:title>Pink Gold Birthday Balloon Decoration - View 2</image:title>
+      <image:caption>Pink Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-gold-birthday-decoration-3.webp</image:loc>
+      <image:title>Pink Gold Birthday Balloon Decoration - View 3</image:title>
+      <image:caption>Pink Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-gold-birthday-decoration-4.webp</image:loc>
+      <image:title>Pink Gold Birthday Balloon Decoration - View 4</image:title>
+      <image:caption>Pink Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/jungle-safari-birthday-decoration-1.webp</image:loc>
+      <image:title>Jungle Safari Birthday Balloon Decoration</image:title>
+      <image:caption>Jungle Safari Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/jungle-safari-birthday-decoration-2.webp</image:loc>
+      <image:title>Jungle Safari Birthday Balloon Decoration - View 2</image:title>
+      <image:caption>Jungle Safari Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/jungle-theme-birthday-wall-decoration-1.webp</image:loc>
+      <image:title>Jungle Theme Birthday Wall Decoration</image:title>
+      <image:caption>Jungle Theme Birthday Wall Decoration in Kanpur by Zora Events - Design ZR-BD09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/jungle-theme-birthday-wall-decoration-2.webp</image:loc>
+      <image:title>Jungle Theme Birthday Wall Decoration - View 2</image:title>
+      <image:caption>Jungle Theme Birthday Wall Decoration in Kanpur by Zora Events - Design ZR-BD09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/jungle-theme-birthday-wall-decoration-3.webp</image:loc>
+      <image:title>Jungle Theme Birthday Wall Decoration - View 3</image:title>
+      <image:caption>Jungle Theme Birthday Wall Decoration in Kanpur by Zora Events - Design ZR-BD09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/lavender-gold-birthday-decoration-1.webp</image:loc>
+      <image:title>Lavender Gold Birthday Balloon Decoration</image:title>
+      <image:caption>Lavender Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/lavender-gold-birthday-decoration-2.webp</image:loc>
+      <image:title>Lavender Gold Birthday Balloon Decoration - View 2</image:title>
+      <image:caption>Lavender Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/lavender-gold-birthday-decoration-3.webp</image:loc>
+      <image:title>Lavender Gold Birthday Balloon Decoration - View 3</image:title>
+      <image:caption>Lavender Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/lavender-gold-birthday-decoration-4.webp</image:loc>
+      <image:title>Lavender Gold Birthday Balloon Decoration - View 4</image:title>
+      <image:caption>Lavender Gold Birthday Balloon Decoration in Kanpur by Zora Events - Design ZR-BD10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/black-gold-ring-birthday-decoration-1.webp</image:loc>
+      <image:title>Black Gold Ring Birthday Decoration</image:title>
+      <image:caption>Black Gold Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/black-gold-ring-birthday-decoration-2.webp</image:loc>
+      <image:title>Black Gold Ring Birthday Decoration - View 2</image:title>
+      <image:caption>Black Gold Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/black-gold-ring-birthday-decoration-3.webp</image:loc>
+      <image:title>Black Gold Ring Birthday Decoration - View 3</image:title>
+      <image:caption>Black Gold Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/red-white-gold-ring-birthday-decoration-1.webp</image:loc>
+      <image:title>Red White Gold Ring Birthday Decoration</image:title>
+      <image:caption>Red White Gold Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/red-white-gold-ring-birthday-decoration-2.webp</image:loc>
+      <image:title>Red White Gold Ring Birthday Decoration - View 2</image:title>
+      <image:caption>Red White Gold Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/red-white-gold-ring-birthday-decoration-3.webp</image:loc>
+      <image:title>Red White Gold Ring Birthday Decoration - View 3</image:title>
+      <image:caption>Red White Gold Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/red-white-gold-ring-birthday-decoration-4.webp</image:loc>
+      <image:title>Red White Gold Ring Birthday Decoration - View 4</image:title>
+      <image:caption>Red White Gold Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/rose-gold-boho-birthday-decoration-1.webp</image:loc>
+      <image:title>Rose Gold Boho Ring Birthday Decoration</image:title>
+      <image:caption>Rose Gold Boho Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/rose-gold-boho-birthday-decoration-2.webp</image:loc>
+      <image:title>Rose Gold Boho Ring Birthday Decoration - View 2</image:title>
+      <image:caption>Rose Gold Boho Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/rose-gold-boho-birthday-decoration-3.webp</image:loc>
+      <image:title>Rose Gold Boho Ring Birthday Decoration - View 3</image:title>
+      <image:caption>Rose Gold Boho Ring Birthday Decoration in Kanpur by Zora Events - Design ZR-BD13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/peach-rose-gold-birthday-decoration-1.webp</image:loc>
+      <image:title>Peach Rose Gold Birthday Backdrop Decoration</image:title>
+      <image:caption>Peach Rose Gold Birthday Backdrop Decoration in Kanpur by Zora Events - Design ZR-BD14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/peach-rose-gold-birthday-decoration-2.webp</image:loc>
+      <image:title>Peach Rose Gold Birthday Backdrop Decoration - View 2</image:title>
+      <image:caption>Peach Rose Gold Birthday Backdrop Decoration in Kanpur by Zora Events - Design ZR-BD14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/peach-rose-gold-birthday-decoration-3.webp</image:loc>
+      <image:title>Peach Rose Gold Birthday Backdrop Decoration - View 3</image:title>
+      <image:caption>Peach Rose Gold Birthday Backdrop Decoration in Kanpur by Zora Events - Design ZR-BD14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/copper-white-boho-ring-decoration-1.webp</image:loc>
+      <image:title>Copper White Boho Birthday Ring Decoration</image:title>
+      <image:caption>Copper White Boho Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD15</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/copper-white-boho-ring-decoration-2.webp</image:loc>
+      <image:title>Copper White Boho Birthday Ring Decoration - View 2</image:title>
+      <image:caption>Copper White Boho Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD15</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/copper-white-boho-ring-decoration-3.webp</image:loc>
+      <image:title>Copper White Boho Birthday Ring Decoration - View 3</image:title>
+      <image:caption>Copper White Boho Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD15</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/lion-king-birthday-ring-decoration-1.webp</image:loc>
+      <image:title>Lion King Jungle Birthday Ring Decoration</image:title>
+      <image:caption>Lion King Jungle Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD16</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/barbie-teal-gold-birthday-decoration-1.webp</image:loc>
+      <image:title>Barbie Teal Gold Birthday Ring Decoration</image:title>
+      <image:caption>Barbie Teal Gold Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD17</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/barbie-teal-gold-birthday-decoration-2.webp</image:loc>
+      <image:title>Barbie Teal Gold Birthday Ring Decoration - View 2</image:title>
+      <image:caption>Barbie Teal Gold Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD17</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/barbie-teal-gold-birthday-decoration-3.webp</image:loc>
+      <image:title>Barbie Teal Gold Birthday Ring Decoration - View 3</image:title>
+      <image:caption>Barbie Teal Gold Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD17</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/gold-pink-birthday-ring-decoration-1.webp</image:loc>
+      <image:title>Gold Pink Birthday Ring Decoration</image:title>
+      <image:caption>Gold Pink Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD18</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/gold-pink-birthday-ring-decoration-2.webp</image:loc>
+      <image:title>Gold Pink Birthday Ring Decoration - View 2</image:title>
+      <image:caption>Gold Pink Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD18</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/gold-pink-birthday-ring-decoration-3.webp</image:loc>
+      <image:title>Gold Pink Birthday Ring Decoration - View 3</image:title>
+      <image:caption>Gold Pink Birthday Ring Decoration in Kanpur by Zora Events - Design ZR-BD18</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/burgundy-silver-60th-birthday-decoration-1.webp</image:loc>
+      <image:title>60th Birthday Burgundy Silver Ring Decoration</image:title>
+      <image:caption>60th Birthday Burgundy Silver Ring Decoration in Kanpur by Zora Events - Design ZR-BD19</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/burgundy-silver-60th-birthday-decoration-2.webp</image:loc>
+      <image:title>60th Birthday Burgundy Silver Ring Decoration - View 2</image:title>
+      <image:caption>60th Birthday Burgundy Silver Ring Decoration in Kanpur by Zora Events - Design ZR-BD19</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/burgundy-silver-60th-birthday-decoration-3.webp</image:loc>
+      <image:title>60th Birthday Burgundy Silver Ring Decoration - View 3</image:title>
+      <image:caption>60th Birthday Burgundy Silver Ring Decoration in Kanpur by Zora Events - Design ZR-BD19</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/burgundy-silver-60th-birthday-decoration-4.webp</image:loc>
+      <image:title>60th Birthday Burgundy Silver Ring Decoration - View 4</image:title>
+      <image:caption>60th Birthday Burgundy Silver Ring Decoration in Kanpur by Zora Events - Design ZR-BD19</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pastel-pink-1st-birthday-decoration-1.webp</image:loc>
+      <image:title>Pastel Pink 1st Birthday Princess Decoration</image:title>
+      <image:caption>Pastel Pink 1st Birthday Princess Decoration in Kanpur by Zora Events - Design ZR-BD20</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pastel-pink-1st-birthday-decoration-2.webp</image:loc>
+      <image:title>Pastel Pink 1st Birthday Princess Decoration - View 2</image:title>
+      <image:caption>Pastel Pink 1st Birthday Princess Decoration in Kanpur by Zora Events - Design ZR-BD20</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pastel-pink-1st-birthday-decoration-3.webp</image:loc>
+      <image:title>Pastel Pink 1st Birthday Princess Decoration - View 3</image:title>
+      <image:caption>Pastel Pink 1st Birthday Princess Decoration in Kanpur by Zora Events - Design ZR-BD20</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/purple-butterfly-double-arch-decoration-1.webp</image:loc>
+      <image:title>Purple Butterfly Double Arch Birthday Decoration</image:title>
+      <image:caption>Purple Butterfly Double Arch Birthday Decoration in Kanpur by Zora Events - Design ZR-BD21</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/purple-butterfly-double-arch-decoration-2.webp</image:loc>
+      <image:title>Purple Butterfly Double Arch Birthday Decoration - View 2</image:title>
+      <image:caption>Purple Butterfly Double Arch Birthday Decoration in Kanpur by Zora Events - Design ZR-BD21</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/blush-gold-18th-birthday-decoration-1.webp</image:loc>
+      <image:title>Blush Gold 18th Birthday Arch Decoration</image:title>
+      <image:caption>Blush Gold 18th Birthday Arch Decoration in Kanpur by Zora Events - Design ZR-BD22</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/blush-gold-18th-birthday-decoration-2.webp</image:loc>
+      <image:title>Blush Gold 18th Birthday Arch Decoration - View 2</image:title>
+      <image:caption>Blush Gold 18th Birthday Arch Decoration in Kanpur by Zora Events - Design ZR-BD22</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/blush-gold-18th-birthday-decoration-3.webp</image:loc>
+      <image:title>Blush Gold 18th Birthday Arch Decoration - View 3</image:title>
+      <image:caption>Blush Gold 18th Birthday Arch Decoration in Kanpur by Zora Events - Design ZR-BD22</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/blush-gold-18th-birthday-decoration-4.webp</image:loc>
+      <image:title>Blush Gold 18th Birthday Arch Decoration - View 4</image:title>
+      <image:caption>Blush Gold 18th Birthday Arch Decoration in Kanpur by Zora Events - Design ZR-BD22</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/royal-blue-yellow-birthday-decoration-1.webp</image:loc>
+      <image:title>Royal Blue Yellow Luxury Birthday Decoration</image:title>
+      <image:caption>Royal Blue Yellow Luxury Birthday Decoration in Kanpur by Zora Events - Design ZR-BD23</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/royal-blue-yellow-birthday-decoration-2.webp</image:loc>
+      <image:title>Royal Blue Yellow Luxury Birthday Decoration - View 2</image:title>
+      <image:caption>Royal Blue Yellow Luxury Birthday Decoration in Kanpur by Zora Events - Design ZR-BD23</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/royal-blue-yellow-birthday-decoration-3.webp</image:loc>
+      <image:title>Royal Blue Yellow Luxury Birthday Decoration - View 3</image:title>
+      <image:caption>Royal Blue Yellow Luxury Birthday Decoration in Kanpur by Zora Events - Design ZR-BD23</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-baby-shower-decoration-1.webp</image:loc>
+      <image:title>Pink Blue Baby Shower Decoration</image:title>
+      <image:caption>Pink Blue Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-baby-shower-decoration-2.webp</image:loc>
+      <image:title>Pink Blue Baby Shower Decoration - View 2</image:title>
+      <image:caption>Pink Blue Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-baby-shower-decoration-3.webp</image:loc>
+      <image:title>Pink Blue Baby Shower Decoration - View 3</image:title>
+      <image:caption>Pink Blue Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-baby-shower-decoration-4.webp</image:loc>
+      <image:title>Pink Blue Baby Shower Decoration - View 4</image:title>
+      <image:caption>Pink Blue Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/baby-shower-balloon-decoration-1.webp</image:loc>
+      <image:title>Baby Shower Balloon Decoration</image:title>
+      <image:caption>Baby Shower Balloon Decoration in Kanpur by Zora Events - Design ZR-BS02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/baby-shower-balloon-decoration-2.webp</image:loc>
+      <image:title>Baby Shower Balloon Decoration - View 2</image:title>
+      <image:caption>Baby Shower Balloon Decoration in Kanpur by Zora Events - Design ZR-BS02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/baby-shower-balloon-decoration-3.webp</image:loc>
+      <image:title>Baby Shower Balloon Decoration - View 3</image:title>
+      <image:caption>Baby Shower Balloon Decoration in Kanpur by Zora Events - Design ZR-BS02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-moon-baby-shower-decoration-1.webp</image:loc>
+      <image:title>Pink Blue Moon Baby Shower Decoration</image:title>
+      <image:caption>Pink Blue Moon Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS03</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-moon-baby-shower-decoration-2.webp</image:loc>
+      <image:title>Pink Blue Moon Baby Shower Decoration - View 2</image:title>
+      <image:caption>Pink Blue Moon Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS03</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-moon-baby-shower-decoration-3.webp</image:loc>
+      <image:title>Pink Blue Moon Baby Shower Decoration - View 3</image:title>
+      <image:caption>Pink Blue Moon Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS03</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/pink-blue-frame-baby-shower-decoration-1.webp</image:loc>
+      <image:title>Pink Blue Frame Baby Shower Decoration</image:title>
+      <image:caption>Pink Blue Frame Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS04</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/moon-stars-baby-shower-decoration-1.webp</image:loc>
+      <image:title>Moon Stars Baby Shower Balloon Decoration</image:title>
+      <image:caption>Moon Stars Baby Shower Balloon Decoration in Kanpur by Zora Events - Design ZR-BS05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/moon-stars-baby-shower-decoration-2.webp</image:loc>
+      <image:title>Moon Stars Baby Shower Balloon Decoration - View 2</image:title>
+      <image:caption>Moon Stars Baby Shower Balloon Decoration in Kanpur by Zora Events - Design ZR-BS05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/moon-stars-baby-shower-decoration-3.webp</image:loc>
+      <image:title>Moon Stars Baby Shower Balloon Decoration - View 3</image:title>
+      <image:caption>Moon Stars Baby Shower Balloon Decoration in Kanpur by Zora Events - Design ZR-BS05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/simple-baby-shower-decoration-1.webp</image:loc>
+      <image:title>Simple Baby Shower Balloon Decoration</image:title>
+      <image:caption>Simple Baby Shower Balloon Decoration in Kanpur by Zora Events - Design ZR-BS06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/boy-or-girl-gender-reveal-decoration-1.webp</image:loc>
+      <image:title>Boy or Girl Gender Reveal Decoration</image:title>
+      <image:caption>Boy or Girl Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/boy-or-girl-gender-reveal-decoration-2.webp</image:loc>
+      <image:title>Boy or Girl Gender Reveal Decoration - View 2</image:title>
+      <image:caption>Boy or Girl Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/boy-or-girl-gender-reveal-decoration-3.webp</image:loc>
+      <image:title>Boy or Girl Gender Reveal Decoration - View 3</image:title>
+      <image:caption>Boy or Girl Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/boy-or-girl-gender-reveal-decoration-4.webp</image:loc>
+      <image:title>Boy or Girl Gender Reveal Decoration - View 4</image:title>
+      <image:caption>Boy or Girl Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/princess-astronaut-gender-reveal-decoration-1.webp</image:loc>
+      <image:title>Princess Astronaut Gender Reveal Decoration</image:title>
+      <image:caption>Princess Astronaut Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/princess-astronaut-gender-reveal-decoration-2.webp</image:loc>
+      <image:title>Princess Astronaut Gender Reveal Decoration - View 2</image:title>
+      <image:caption>Princess Astronaut Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/princess-astronaut-gender-reveal-decoration-3.webp</image:loc>
+      <image:title>Princess Astronaut Gender Reveal Decoration - View 3</image:title>
+      <image:caption>Princess Astronaut Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/princess-astronaut-gender-reveal-decoration-4.webp</image:loc>
+      <image:title>Princess Astronaut Gender Reveal Decoration - View 4</image:title>
+      <image:caption>Princess Astronaut Gender Reveal Decoration in Kanpur by Zora Events - Design ZR-BS08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-neon-baby-shower-ring-1.webp</image:loc>
+      <image:title>Oh Baby Neon Baby Shower Ring Decoration</image:title>
+      <image:caption>Oh Baby Neon Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-neon-baby-shower-ring-2.webp</image:loc>
+      <image:title>Oh Baby Neon Baby Shower Ring Decoration - View 2</image:title>
+      <image:caption>Oh Baby Neon Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-neon-baby-shower-ring-3.webp</image:loc>
+      <image:title>Oh Baby Neon Baby Shower Ring Decoration - View 3</image:title>
+      <image:caption>Oh Baby Neon Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-neon-baby-shower-ring-4.webp</image:loc>
+      <image:title>Oh Baby Neon Baby Shower Ring Decoration - View 4</image:title>
+      <image:caption>Oh Baby Neon Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-neon-baby-shower-ring-5.webp</image:loc>
+      <image:title>Oh Baby Neon Baby Shower Ring Decoration - View 5</image:title>
+      <image:caption>Oh Baby Neon Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/fairy-lights-baby-shower-ring-1.webp</image:loc>
+      <image:title>Fairy Lights Baby Shower Ring Decoration</image:title>
+      <image:caption>Fairy Lights Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/fairy-lights-baby-shower-ring-2.webp</image:loc>
+      <image:title>Fairy Lights Baby Shower Ring Decoration - View 2</image:title>
+      <image:caption>Fairy Lights Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/fairy-lights-baby-shower-ring-3.webp</image:loc>
+      <image:title>Fairy Lights Baby Shower Ring Decoration - View 3</image:title>
+      <image:caption>Fairy Lights Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/split-pastel-oh-baby-ring-1.webp</image:loc>
+      <image:title>Split Pastel Oh Baby Ring Decoration</image:title>
+      <image:caption>Split Pastel Oh Baby Ring Decoration in Kanpur by Zora Events - Design ZR-BS11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/split-pastel-oh-baby-ring-2.webp</image:loc>
+      <image:title>Split Pastel Oh Baby Ring Decoration - View 2</image:title>
+      <image:caption>Split Pastel Oh Baby Ring Decoration in Kanpur by Zora Events - Design ZR-BS11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/split-pastel-oh-baby-ring-3.webp</image:loc>
+      <image:title>Split Pastel Oh Baby Ring Decoration - View 3</image:title>
+      <image:caption>Split Pastel Oh Baby Ring Decoration in Kanpur by Zora Events - Design ZR-BS11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/neon-curtain-baby-shower-ring-1.webp</image:loc>
+      <image:title>Neon Curtain Baby Shower Ring Decoration</image:title>
+      <image:caption>Neon Curtain Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/neon-curtain-baby-shower-ring-2.webp</image:loc>
+      <image:title>Neon Curtain Baby Shower Ring Decoration - View 2</image:title>
+      <image:caption>Neon Curtain Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/neon-curtain-baby-shower-ring-3.webp</image:loc>
+      <image:title>Neon Curtain Baby Shower Ring Decoration - View 3</image:title>
+      <image:caption>Neon Curtain Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/multicolor-baby-shower-ring-decoration-1.webp</image:loc>
+      <image:title>Multicolor Baby Shower Ring Decoration</image:title>
+      <image:caption>Multicolor Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/multicolor-baby-shower-ring-decoration-2.webp</image:loc>
+      <image:title>Multicolor Baby Shower Ring Decoration - View 2</image:title>
+      <image:caption>Multicolor Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/compact-moon-star-baby-shower-ring-1.webp</image:loc>
+      <image:title>Compact Moon Star Baby Shower Ring Decoration</image:title>
+      <image:caption>Compact Moon Star Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/compact-moon-star-baby-shower-ring-2.webp</image:loc>
+      <image:title>Compact Moon Star Baby Shower Ring Decoration - View 2</image:title>
+      <image:caption>Compact Moon Star Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/compact-moon-star-baby-shower-ring-3.webp</image:loc>
+      <image:title>Compact Moon Star Baby Shower Ring Decoration - View 3</image:title>
+      <image:caption>Compact Moon Star Baby Shower Ring Decoration in Kanpur by Zora Events - Design ZR-BS14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-hedge-wall-decoration-1.webp</image:loc>
+      <image:title>Oh Baby Hedge Wall Baby Shower Decoration</image:title>
+      <image:caption>Oh Baby Hedge Wall Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS15</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-hedge-wall-decoration-2.webp</image:loc>
+      <image:title>Oh Baby Hedge Wall Baby Shower Decoration - View 2</image:title>
+      <image:caption>Oh Baby Hedge Wall Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS15</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/oh-baby-hedge-wall-decoration-3.webp</image:loc>
+      <image:title>Oh Baby Hedge Wall Baby Shower Decoration - View 3</image:title>
+      <image:caption>Oh Baby Hedge Wall Baby Shower Decoration in Kanpur by Zora Events - Design ZR-BS15</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-twin-babies-decoration-1.webp</image:loc>
+      <image:title>Welcome Twin Babies Pink Blue Decoration</image:title>
+      <image:caption>Welcome Twin Babies Pink Blue Decoration in Kanpur by Zora Events - Design ZR-WB01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-twin-babies-decoration-2.webp</image:loc>
+      <image:title>Welcome Twin Babies Pink Blue Decoration - View 2</image:title>
+      <image:caption>Welcome Twin Babies Pink Blue Decoration in Kanpur by Zora Events - Design ZR-WB01</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-twin-babies-fringe-decoration-1.webp</image:loc>
+      <image:title>Welcome Twin Babies Fringe Decoration</image:title>
+      <image:caption>Welcome Twin Babies Fringe Decoration in Kanpur by Zora Events - Design ZR-WB02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-twin-babies-fringe-decoration-2.webp</image:loc>
+      <image:title>Welcome Twin Babies Fringe Decoration - View 2</image:title>
+      <image:caption>Welcome Twin Babies Fringe Decoration in Kanpur by Zora Events - Design ZR-WB02</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-twin-babies-arch-decoration-1.webp</image:loc>
+      <image:title>Welcome Twin Babies Pastel Arch Decoration</image:title>
+      <image:caption>Welcome Twin Babies Pastel Arch Decoration in Kanpur by Zora Events - Design ZR-WB03</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-twin-babies-arch-decoration-2.webp</image:loc>
+      <image:title>Welcome Twin Babies Pastel Arch Decoration - View 2</image:title>
+      <image:caption>Welcome Twin Babies Pastel Arch Decoration in Kanpur by Zora Events - Design ZR-WB03</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-blue-arch-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Boy Blue Arch Decoration</image:title>
+      <image:caption>Welcome Baby Boy Blue Arch Decoration in Kanpur by Zora Events - Design ZR-WB04</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-blue-arch-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Boy Blue Arch Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Boy Blue Arch Decoration in Kanpur by Zora Events - Design ZR-WB04</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-blue-arch-decoration-3.webp</image:loc>
+      <image:title>Welcome Baby Boy Blue Arch Decoration - View 3</image:title>
+      <image:caption>Welcome Baby Boy Blue Arch Decoration in Kanpur by Zora Events - Design ZR-WB04</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-light-blue-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Boy Light Blue White Decoration</image:title>
+      <image:caption>Welcome Baby Boy Light Blue White Decoration in Kanpur by Zora Events - Design ZR-WB05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-light-blue-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Boy Light Blue White Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Boy Light Blue White Decoration in Kanpur by Zora Events - Design ZR-WB05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-light-blue-decoration-3.webp</image:loc>
+      <image:title>Welcome Baby Boy Light Blue White Decoration - View 3</image:title>
+      <image:caption>Welcome Baby Boy Light Blue White Decoration in Kanpur by Zora Events - Design ZR-WB05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-light-blue-decoration-4.webp</image:loc>
+      <image:title>Welcome Baby Boy Light Blue White Decoration - View 4</image:title>
+      <image:caption>Welcome Baby Boy Light Blue White Decoration in Kanpur by Zora Events - Design ZR-WB05</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-pink-fringe-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Girl Pink Fringe Decoration</image:title>
+      <image:caption>Welcome Baby Girl Pink Fringe Decoration in Kanpur by Zora Events - Design ZR-WB06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-pink-fringe-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Girl Pink Fringe Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Girl Pink Fringe Decoration in Kanpur by Zora Events - Design ZR-WB06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-pink-fringe-decoration-3.webp</image:loc>
+      <image:title>Welcome Baby Girl Pink Fringe Decoration - View 3</image:title>
+      <image:caption>Welcome Baby Girl Pink Fringe Decoration in Kanpur by Zora Events - Design ZR-WB06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-pink-fringe-decoration-4.webp</image:loc>
+      <image:title>Welcome Baby Girl Pink Fringe Decoration - View 4</image:title>
+      <image:caption>Welcome Baby Girl Pink Fringe Decoration in Kanpur by Zora Events - Design ZR-WB06</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-blue-cream-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Boy Blue Cream Decoration</image:title>
+      <image:caption>Welcome Baby Boy Blue Cream Decoration in Kanpur by Zora Events - Design ZR-WB07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-blue-cream-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Boy Blue Cream Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Boy Blue Cream Decoration in Kanpur by Zora Events - Design ZR-WB07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-blue-cream-decoration-3.webp</image:loc>
+      <image:title>Welcome Baby Boy Blue Cream Decoration - View 3</image:title>
+      <image:caption>Welcome Baby Boy Blue Cream Decoration in Kanpur by Zora Events - Design ZR-WB07</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/simple-welcome-baby-girl-decoration-1.webp</image:loc>
+      <image:title>Simple Welcome Baby Girl Pink Decoration</image:title>
+      <image:caption>Simple Welcome Baby Girl Pink Decoration in Kanpur by Zora Events - Design ZR-WB08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/simple-welcome-baby-girl-decoration-2.webp</image:loc>
+      <image:title>Simple Welcome Baby Girl Pink Decoration - View 2</image:title>
+      <image:caption>Simple Welcome Baby Girl Pink Decoration in Kanpur by Zora Events - Design ZR-WB08</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/simple-welcome-baby-boy-decoration-1.webp</image:loc>
+      <image:title>Simple Welcome Baby Boy Blue Decoration</image:title>
+      <image:caption>Simple Welcome Baby Boy Blue Decoration in Kanpur by Zora Events - Design ZR-WB09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/simple-welcome-baby-boy-decoration-2.webp</image:loc>
+      <image:title>Simple Welcome Baby Boy Blue Decoration - View 2</image:title>
+      <image:caption>Simple Welcome Baby Boy Blue Decoration in Kanpur by Zora Events - Design ZR-WB09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/simple-welcome-baby-boy-decoration-3.webp</image:loc>
+      <image:title>Simple Welcome Baby Boy Blue Decoration - View 3</image:title>
+      <image:caption>Simple Welcome Baby Boy Blue Decoration in Kanpur by Zora Events - Design ZR-WB09</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-room-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Girl Room Rose Petals Decoration</image:title>
+      <image:caption>Welcome Baby Girl Room Rose Petals Decoration in Kanpur by Zora Events - Design ZR-WB10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-room-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Girl Room Rose Petals Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Girl Room Rose Petals Decoration in Kanpur by Zora Events - Design ZR-WB10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-room-decoration-3.webp</image:loc>
+      <image:title>Welcome Baby Girl Room Rose Petals Decoration - View 3</image:title>
+      <image:caption>Welcome Baby Girl Room Rose Petals Decoration in Kanpur by Zora Events - Design ZR-WB10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-floral-pathway-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Girl Floral Pathway Decoration</image:title>
+      <image:caption>Welcome Baby Girl Floral Pathway Decoration in Kanpur by Zora Events - Design ZR-WB11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-floral-pathway-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Girl Floral Pathway Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Girl Floral Pathway Decoration in Kanpur by Zora Events - Design ZR-WB11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-ceiling-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Boy Ceiling Balloon Decoration</image:title>
+      <image:caption>Welcome Baby Boy Ceiling Balloon Decoration in Kanpur by Zora Events - Design ZR-WB12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-ceiling-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Boy Ceiling Balloon Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Boy Ceiling Balloon Decoration in Kanpur by Zora Events - Design ZR-WB12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-boy-ceiling-decoration-3.webp</image:loc>
+      <image:title>Welcome Baby Boy Ceiling Balloon Decoration - View 3</image:title>
+      <image:caption>Welcome Baby Boy Ceiling Balloon Decoration in Kanpur by Zora Events - Design ZR-WB12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/grand-welcome-twin-babies-decoration-1.webp</image:loc>
+      <image:title>Grand Welcome Twin Babies Balloon Decoration</image:title>
+      <image:caption>Grand Welcome Twin Babies Balloon Decoration in Kanpur by Zora Events - Design ZR-WB13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/grand-welcome-twin-babies-decoration-2.webp</image:loc>
+      <image:title>Grand Welcome Twin Babies Balloon Decoration - View 2</image:title>
+      <image:caption>Grand Welcome Twin Babies Balloon Decoration in Kanpur by Zora Events - Design ZR-WB13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/grand-welcome-twin-babies-decoration-3.webp</image:loc>
+      <image:title>Grand Welcome Twin Babies Balloon Decoration - View 3</image:title>
+      <image:caption>Grand Welcome Twin Babies Balloon Decoration in Kanpur by Zora Events - Design ZR-WB13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/grand-welcome-twin-babies-decoration-4.webp</image:loc>
+      <image:title>Grand Welcome Twin Babies Balloon Decoration - View 4</image:title>
+      <image:caption>Grand Welcome Twin Babies Balloon Decoration in Kanpur by Zora Events - Design ZR-WB13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-pink-ring-decoration-1.webp</image:loc>
+      <image:title>Welcome Baby Girl Pink Ring Arch Decoration</image:title>
+      <image:caption>Welcome Baby Girl Pink Ring Arch Decoration in Kanpur by Zora Events - Design ZR-WB14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-pink-ring-decoration-2.webp</image:loc>
+      <image:title>Welcome Baby Girl Pink Ring Arch Decoration - View 2</image:title>
+      <image:caption>Welcome Baby Girl Pink Ring Arch Decoration in Kanpur by Zora Events - Design ZR-WB14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/gallery/welcome-baby-girl-pink-ring-decoration-3.webp</image:loc>
+      <image:title>Welcome Baby Girl Pink Ring Arch Decoration - View 3</image:title>
+      <image:caption>Welcome Baby Girl Pink Ring Arch Decoration in Kanpur by Zora Events - Design ZR-WB14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://namansingh-csjmu.github.io/ZoraEventsKanpur/assets/before-after/after-balloon-decoration-kanpur.webp</image:loc>
+      <image:title>Wild One Jungle Safari 1st Birthday Decoration</image:title>
+      <image:caption>Before and after Wild One jungle safari 1st birthday balloon decoration transformation by Zora Events Kanpur</image:caption>
+    </image:image>
   </url>
 </urlset>
